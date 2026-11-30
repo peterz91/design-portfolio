@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" class="is-open">
+<head>
+    <meta charset="UTF-8">
+    <base href="../">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puffy Lux: AI product imagery, hero and ad · Petar Živković</title>
+    <meta name="description" content="Unofficial concept. A hiring brief from Puffy: a mobile hero for the Lux mattress page and a 1080×1350 sale ad, rebuilt around new AI product imagery.">
+    <link rel="canonical" href="https://peterz91.github.io/design-portfolio/puffy/">
+    <meta name="theme-color" content="#f8f5f0" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://peterz91.github.io/design-portfolio/puffy/">
+    <meta property="og:title" content="Puffy Lux: AI product imagery, hero and ad">
+    <meta property="og:description" content="Unofficial concept. A hiring brief from Puffy: a mobile hero for the Lux mattress page and a 1080×1350 sale ad, rebuilt around new AI product imagery.">
+    <meta property="og:image" content="https://peterz91.github.io/design-portfolio/images/og/puffy.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="The Puffy Lux mattress on a low bed in a calm greige bedroom with linen curtains.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="favicon.ico?v=2" sizes="32x32">
+    <link rel="icon" href="favicon-32.png?v=2" type="image/png" sizes="32x32">
+    <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+
+    <!-- Theme before first paint: the visitor's saved choice, else the OS setting. -->
+    <script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (t !== 'light' && t !== 'dark') {
+                t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            }
+            document.documentElement.setAttribute('data-theme', t);
+            document.documentElement.classList.add('js');
+            if (location.hash === '#experience' && location.protocol !== 'file:') document.documentElement.classList.add('is-exp');   // Experience from the first paint (script.js §16)
+        })();
+    </script>
+
+    <!-- Geologica (variable, weight axis 100–900; the same files Google serves for any range), latin + latin-ext only. The @font-face rules are copied from
+         https://fonts.googleapis.com/css2?family=Geologica:wght@200..700&display=swap (v5, 1 Oct 2026),
+         so the page doesn't wait on that stylesheet. Text shows in the fallback font, then swaps. -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.gstatic.com/s/geologica/v5/oY1l8evIr7j9P3TN9YwNAdyjzUyDKkKdAGOJh1UlCDUIhAIdhCZOn1fLsig7jfvCCPHZckUWE1lELWNN-w.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+        @font-face {
+            font-family: 'Geologica'; font-style: normal; font-weight: 100 900; font-display: swap;
+            src: url(https://fonts.gstatic.com/s/geologica/v5/oY1l8evIr7j9P3TN9YwNAdyjzUyDKkKdAGOJh1UlCDUIhAIdhCZOn1fLsig7jfvCCPHZckUWHVlELWNN-8tr.woff2) format('woff2');
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+        @font-face {
+            font-family: 'Geologica'; font-style: normal; font-weight: 100 900; font-display: swap;
+            src: url(https://fonts.gstatic.com/s/geologica/v5/oY1l8evIr7j9P3TN9YwNAdyjzUyDKkKdAGOJh1UlCDUIhAIdhCZOn1fLsig7jfvCCPHZckUWE1lELWNN-w.woff2) format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+        /* Fallback scaled to Geologica's width (measured: +5.5% at 300, +2.6% at 600), so lines
+           don't re-wrap and the page doesn't jump when the web font arrives. */
+        @font-face {
+            font-family: 'Geologica Fallback'; font-weight: 100 500;
+            src: local('Arial'), local('ArialMT'), local('Helvetica'), local('Liberation Sans');
+            size-adjust: 105.5%;
+        }
+        @font-face {
+            font-family: 'Geologica Fallback'; font-weight: 600 900;
+            src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Bold'), local('Liberation Sans Bold');
+            size-adjust: 102.6%;
+        }
+    </style>
+    <link rel="stylesheet" href="css/style.css?v=51">
+</head>
+<body class="dir-a">
+    <a class="skip" href="puffy/#project">Skip to the project</a>
+    <div class="a_shell">
+        <header class="a_side is-project is-open" id="top" data-brand="puffy">
+            <div class="hero_id">
+                <span class="hero_frame">
+                    <img class="hero_photo" src="images/petar-zivkovic-326.webp"
+                         srcset="images/petar-zivkovic-326.webp 2x, images/petar-zivkovic-489.webp 3x"
+                         width="163" height="163" alt="Portrait of Petar Živković" fetchpriority="high">
+                    <span class="hero_logo" aria-hidden="true">
+                    <span class="hero_logo-mark" data-for="stmnt-studios" style="-webkit-mask-image: url(images/logos/stmnt-studios.png); mask-image: url(images/logos/stmnt-studios.png)"></span>
+                    <span class="hero_logo-mark" data-for="stmnt-wear" style="-webkit-mask-image: url(images/logos/stmnt-wear.png); mask-image: url(images/logos/stmnt-wear.png)"></span>
+                    <span class="hero_logo-mark" data-for="qure-skincare" style="-webkit-mask-image: url(images/logos/qure-skincare.svg); mask-image: url(images/logos/qure-skincare.svg)"></span>
+                    <span class="hero_logo-mark" data-for="kvant" style="-webkit-mask-image: url(images/logos/kvant.svg); mask-image: url(images/logos/kvant.svg)"></span>
+                    <span class="hero_logo-mark" data-for="level-bath" style="-webkit-mask-image: url(images/logos/level-bath.svg); mask-image: url(images/logos/level-bath.svg)"></span>
+                    <span class="hero_logo-mark is-current" data-for="puffy" style="-webkit-mask-image: url(images/logos/puffy.svg); mask-image: url(images/logos/puffy.svg)"></span>
+                    <span class="hero_logo-mark" data-for="ustedi" style="-webkit-mask-image: url(images/logos/ustedi.png); mask-image: url(images/logos/ustedi.png)"></span>
+                    </span>
+                </span>
+                <nav class="hero_stack" aria-label="Contact">
+                    <a class="hero_stack-item" href="mailto:peter.zivkovic@gmail.com" aria-label="Email peter.zivkovic@gmail.com" title="Email">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/></svg>
+                    </a>
+                    <a class="hero_stack-item" href="https://www.linkedin.com/in/petarz/" target="_blank" rel="noopener" aria-label="LinkedIn profile (opens in a new tab)" title="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                    </a>
+                    <a class="hero_stack-item" href="https://x.com/ZivkovicPeter" target="_blank" rel="noopener" aria-label="X profile (opens in a new tab)" title="X">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.59-6.63 7.59H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.49h2.04L6.49 3.24H4.3l13.31 17.4z"/></svg>
+                    </a>
+                    <button class="hero_stack-item" type="button" data-theme-toggle aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+                        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+                        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+                    </button>
+                </nav>
+            </div>
+            <div class="a_who">
+                <div class="a_who-me" aria-hidden="true">
+                    <p class="hero_name">Petar Živković</p>
+                    <p class="hero_role">Brand &amp; Digital Designer</p>
+                    <p class="hero_skills">Brand&nbsp;systems&nbsp;<span class="hero_sep" aria-hidden="true">/</span><span class="visually-hidden">,</span> Websites&nbsp;<span class="hero_sep" aria-hidden="true">/</span><span class="visually-hidden">,</span> UX&#8288;/&#8288;UI&nbsp;<span class="hero_sep" aria-hidden="true">/</span><span class="visually-hidden">,</span> AI&#8209;assisted&nbsp;imagery&nbsp;<span class="hero_sep" aria-hidden="true">/</span><span class="visually-hidden">,</span> Webflow&nbsp;<span class="hero_sep" aria-hidden="true">/</span><span class="visually-hidden">,</span> Shopify</p>
+                    <div class="a_intro"><p>From 2016 to 2025 I was the only designer at a Zagreb digital agency, taking key visuals for 30+ clients to display, social, web, POS and print. Since 2025 I design and build websites for US clients.</p></div>
+                </div>
+                <div class="a_proj">
+                <div class="a_proj-item" data-for="stmnt-studios">
+                    <p class="a_proj-name">STMNT Studios</p>
+                    <p class="a_proj-kind">2025–26<span class="a_proj-open"> · <a class="link" href="https://www.stmntstudios.com/" target="_blank" rel="noopener">Live site<span class="a_proj-arrow" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></span></p>
+                    <p class="a_proj-what">Website redesign, Webflow build, Google Ads</p>
+                    <p class="a_proj-text">Website redesign and Webflow build for a San Francisco video production company.</p>
+                    <div class="a_proj-more"><p class="a_proj-fact"><span class="a_proj-label">Role</span>Web design, Webflow build, Google Ads, technical SEO</p><p class="a_proj-fact"><span class="a_proj-label">Result</span>The Jun–Sep 2026 search campaign brought two booked sales calls. The client reports a signed five-figure deal from them.</p></div>
+                </div>
+                <div class="a_proj-item" data-for="stmnt-wear">
+                    <p class="a_proj-name">STMNT Wear</p>
+                    <p class="a_proj-kind">2025–26<span class="a_proj-open"> · <a class="link" href="https://www.stmntwear.com/" target="_blank" rel="noopener">Live site<span class="a_proj-arrow" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></span></p>
+                    <p class="a_proj-what">UX audit, homepage and product page redesign</p>
+                    <p class="a_proj-text">A UX audit, then a new homepage and product page, for a Shopify store selling athleisure to soccer players.</p>
+                    <div class="a_proj-more"><p class="a_proj-fact"><span class="a_proj-label">Role</span>UX audit, redesign of the homepage, product page and a few sections, theme build</p></div>
+                </div>
+                <div class="a_proj-item" data-for="qure-skincare">
+                    <p class="a_proj-name">Q-Renew Scalp Serum</p>
+                    <p class="a_proj-kind">Unofficial concept<span class="a_proj-open"> · 2026</span></p>
+                    <p class="a_proj-what">Skincare packaging spec, press file, launch posts</p>
+                    <p class="a_proj-text">A companion serum for Qure’s Q‑Renew helmet: a folding carton designed inside Qure’s own pack system, the press file behind it, and the posts that would launch it.</p>
+                    <div class="a_proj-more"><p class="a_proj-fact"><span class="a_proj-label">Role</span>Packaging artwork, print production, art direction, social layouts</p><p class="a_proj-note">Not affiliated with Qure. The product is made up; the Q monogram and wordmark are Qure’s, used for this concept only.</p></div>
+                </div>
+                <div class="a_proj-item" data-for="kvant">
+                    <p class="a_proj-name">Kvant</p>
+                    <p class="a_proj-kind">Spec assignment<span class="a_proj-open"> · 2026 · <a class="link" href="https://kvant-landing.vercel.app/" target="_blank" rel="noopener">Live page<span class="a_proj-arrow" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></span></p>
+                    <p class="a_proj-what">Brand identity, live landing page, LinkedIn post</p>
+                    <p class="a_proj-text">A one-week spec assignment: an identity, a landing page and a LinkedIn post for Kvant, a fictional Zagreb cybersecurity firm that has to look expert but not cold.</p>
+                    <div class="a_proj-more"><p class="a_proj-fact"><span class="a_proj-label">Role</span>Concept, brand identity, illustration and motion direction, web design</p><p class="a_proj-note">The hero, services and LinkedIn copy came with the assignment, word for word; the concept, the crew and their lines are mine.</p></div>
+                </div>
+                <div class="a_proj-item" data-for="level-bath">
+                    <p class="a_proj-name">Level Bath Co.</p>
+                    <p class="a_proj-kind">Personal concept<span class="a_proj-open"> · 2026</span></p>
+                    <p class="a_proj-what">Brand, AI imagery, ad set</p>
+                    <p class="a_proj-text">A fictional walk-in shower brand and its ad set: photos that read like a neighbour’s snapshots, and a square, blocky identity that reads like a solid local installer.</p>
+                    <div class="a_proj-more"><p class="a_proj-fact"><span class="a_proj-label">Role</span>Brand identity, art direction, AI imagery, ad design</p><p class="a_proj-note">Everyone pictured is AI-generated, a model in a scene, never presented as a real customer.</p></div>
+                </div>
+                <div class="a_proj-item is-current" data-for="puffy">
+                    <h1 class="a_proj-name">Puffy Lux</h1>
+                    <p class="a_proj-kind">Unofficial concept<span class="a_proj-open"> · 2026</span></p>
+                    <p class="a_proj-what">AI product imagery, hero and ad</p>
+                    <p class="a_proj-text">A hiring brief from Puffy: a mobile hero for the Lux mattress page and a 1080×1350 sale ad, rebuilt around new AI product imagery.</p>
+                    <div class="a_proj-more"><p class="a_proj-fact"><span class="a_proj-label">Role</span>AI product imagery, layout</p><p class="a_proj-note">Not affiliated with Puffy: their brand, offer and awards come from the brief; the imagery and the layouts are mine.</p></div>
+                </div>
+                <div class="a_proj-item" data-for="ustedi">
+                    <p class="a_proj-name">Uštedi</p>
+                    <p class="a_proj-kind">Personal concept<span class="a_proj-open"> · 2025–26</span></p>
+                    <p class="a_proj-what">Brand identity, app UI, 146-variable system</p>
+                    <p class="a_proj-text">A grocery price-comparison app: brand identity, UX and UI, on a Figma system of 146 variables.</p>
+                    <div class="a_proj-more"><p class="a_proj-fact"><span class="a_proj-label">Role</span>Brand identity, UX flows, UI, design system, launch ad</p><p class="a_proj-note">Never shipped. Prices are sample data, and store names and logos belong to their owners.</p></div>
+                </div>
+                </div>
+            </div>
+            <p class="a_links"><a class="link" href="#experience">Experience</a></p>
+        </header>
+        <main class="a_main" id="work">
+            <section class="p_view" id="project" data-case="puffy" aria-labelledby="p-title"><div class="p_inner">
+            <div class="p_bar">
+                <h2 class="visually-hidden p_title" id="p-title" tabindex="-1">06 Puffy Lux</h2>
+                <nav class="p_nav" aria-label="Projects"><ul class="p_nav-list"><li><a class="work_chip p_nav-item" href="stmnt-studios/" data-slug="stmnt-studios">STMNT Studios</a></li><li><a class="work_chip p_nav-item" href="stmnt-wear/" data-slug="stmnt-wear">STMNT Wear</a></li><li><a class="work_chip p_nav-item" href="qure-skincare/" data-slug="qure-skincare">Q-Renew</a></li><li><a class="work_chip p_nav-item" href="kvant/" data-slug="kvant">Kvant</a></li><li><a class="work_chip p_nav-item" href="level-bath/" data-slug="level-bath">Level Bath</a></li><li><a class="work_chip p_nav-item" href="puffy/" data-slug="puffy" aria-current="page">Puffy Lux</a></li><li><a class="work_chip p_nav-item" href="ustedi/" data-slug="ustedi">Uštedi</a></li></ul></nav>
+                <a class="work_chip p_close" href="./" data-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Go back</a>
+            </div>
+            <div class="case_gallery p_grid">
+                <figure style="--focus: 50% 68%" class="shot is-wide">
+                    <a class="shot_link" href="images/puffy-cover-full.webp" data-pswp-width="2400" data-pswp-height="1500">
+                        <img src="images/puffy-cover-1200.webp" srcset="images/puffy-cover-1200.webp 1200w, images/puffy-cover-full.webp 2400w" width="1200" height="750" fetchpriority="high" decoding="async" sizes="(max-width: 860px) 100vw, calc(100vw - 400px)" alt="The Puffy Lux mattress on a low bed in a calm greige bedroom with linen curtains.">
+                    </a>
+                    <figcaption class="shot_cap"><b>Cover: the hero image widened to landscape (AI image)</b></figcaption>
+                </figure>
+                <div class="p_text p_lede is-wide"><p>A hiring brief from Puffy: a mobile hero for the Lux mattress page and a 1080×1350 sale ad, rebuilt around new AI product imagery.</p></div>
+                <figure class="shot is-wide">
+                    <a class="shot_link is-board" href="images/puffy-hero-full.webp" data-pswp-width="2400" data-pswp-height="1500">
+                        <img src="images/puffy-hero-1200.webp" srcset="images/puffy-hero-1200.webp 1200w, images/puffy-hero-full.webp 2400w" sizes="(max-width: 860px) 100vw, calc(100vw - 400px)" width="1200" height="750" loading="lazy" decoding="async"
+                             alt="Before and after of the mobile product-page hero: Puffy’s supplied hero with the mattress in a dim room under two large award badges, and the new one with a rattan bed in a bright room, two compact award seals and a See Inside button.">
+                    </a>
+                    <figcaption class="shot_cap"><b>Mobile hero, before and after</b></figcaption>
+                </figure>
+                <div class="p_text is-wide"><h3 class="p_text-title">Rebuilt in their fonts</h3><div class="p_text-body"><p>I rebuilt both layouts in Figma in the fonts puffy.com uses, PT Serif and Mukta, with vector seals, laurels and a See Inside button, and decluttered the hero around a new image. The ad keeps the same offer with a clearer hierarchy: offer and claims copied exactly.</p></div></div>
+                <figure class="shot is-wide">
+                    <a class="shot_link is-board" href="images/puffy-ad-full.webp" data-pswp-width="2400" data-pswp-height="1500">
+                        <img src="images/puffy-ad-1200.webp" srcset="images/puffy-ad-1200.webp 1200w, images/puffy-ad-full.webp 2400w" sizes="(max-width: 860px) 100vw, calc(100vw - 400px)" width="1200" height="750" loading="lazy" decoding="async"
+                             alt="Before and after of the sale ad: Puffy’s supplied Labor Day Sale ad, and the new one with $1,350 off as the headline over a woman resting on the Lux mattress in a bright bedroom, with a Shop the sale button.">
+                    </a>
+                    <figcaption class="shot_cap"><b>Sale ad, before and after</b></figcaption>
+                </figure>
+                <div class="p_text is-wide"><h3 class="p_text-title">Detail-locked imagery</h3><div class="p_text-body"><p>Models garble small labels when they see one product photo. So every detail goes in as its own reference: one camera angle, an isolate of the mattress, seven detail close-ups (the badge, the HYBRID label, both corner caps, both straps) and a style reference.</p></div></div>
+                <figure class="shot is-wide">
+                    <a class="shot_link" href="images/puffy-technique-full.webp" data-pswp-width="3200" data-pswp-height="1808">
+                        <img src="images/puffy-technique-1200.webp" srcset="images/puffy-technique-1200.webp 1200w, images/puffy-technique-full.webp 3200w" sizes="(max-width: 860px) 100vw, calc(100vw - 400px)" width="1200" height="678" loading="lazy" decoding="async"
+                             alt="The FLORA canvas: the mattress isolate and seven detail close-ups wired into exploration and final nodes, with the three finished room styles on the right.">
+                    </a>
+                    <figcaption class="shot_cap"><b>Detail-locked references in FLORA</b></figcaption>
+                </figure>
+                <div class="p_text is-wide"><h3 class="p_text-title">Explore, then final</h3><div class="p_text-body"><p>The cheap model, GPT Image 2.5 Flare at about $0.10 a run, across eight room styles. I pick a composition. Then the same detail references plus the pick, one 2K run on GPT Image 2, about $0.60 with nine references. Japandi, wabi-sabi, dark and moody. The labels came out right first time.</p></div></div>
+                <figure class="shot is-wide">
+                    <a class="shot_link is-board" href="images/puffy-rooms-full.webp" data-pswp-width="2400" data-pswp-height="1080">
+                        <img src="images/puffy-rooms-1200.webp" srcset="images/puffy-rooms-1200.webp 1200w, images/puffy-rooms-full.webp 2400w" sizes="(max-width: 860px) 100vw, calc(100vw - 400px)" width="1200" height="540" loading="lazy" decoding="async"
+                             alt="The Puffy Lux mattress in three room styles: Japandi, wabi-sabi, and dark and moody, its labels and corner details intact.">
+                    </a>
+                    <figcaption class="shot_cap"><b>Room styles</b></figcaption>
+                </figure>
+            </div>
+            <nav class="p_end" aria-labelledby="p-next">
+            <h2 class="work_title p_end-title" id="p-next">Next project</h2>
+            <ol class="tiles a_grid p_next">
+            <li class="tile is-opaque" data-slug="ustedi" data-lanes="graphic ui motion" style="--focus: 56% 60%">
+                <a class="tile_link" href="ustedi/">
+                    <span class="tile_media"><img src="images/ustedi-cover-1200.webp" srcset="images/ustedi-cover-1200.webp 1200w, images/ustedi-cover-full.webp 2400w" width="1200" height="750" loading="lazy" decoding="async" sizes="(max-width: 860px) calc(100vw - 40px), 40vw" alt="A bowl of house keys on a hallway sideboard, a hand reaching for it, and a phone beside it showing the dark Uštedi home screen."><span class="tile_reveal" aria-hidden="true"><span class="tile_reveal-name">Uštedi</span><span class="tile_reveal-what">Brand identity, app UI, 146-variable system</span></span><span class="tile_tag" aria-hidden="true"><span class="tile_tag-name"><span class="tile_tag-no">08</span>Uštedi</span><span class="tile_tag-status">Personal concept</span></span></span>
+                    <span class="tile_cap"><span class="tile_no">07</span><span class="tile_name">Uštedi</span><span class="tile_what">Brand identity, app UI, 146-variable system</span><span class="tile_status">Personal concept</span><span class="tile_arrow" aria-hidden="true"></span></span>
+                </a>
+            </li>
+            </ol>
+            </nav>
+        </div></section>
+        <div class="a_bar">
+                <h2 class="work_title" id="work-title">Selected work</h2>
+                <div class="work_filters" role="group" aria-label="Filter the work">
+                    <button class="work_chip" type="button" data-lane-chip="all" aria-pressed="true">All</button>
+                    <button class="work_chip" type="button" data-lane-chip="graphic" aria-pressed="false">Graphic</button>
+                    <button class="work_chip" type="button" data-lane-chip="ui" aria-pressed="false">UI/UX</button>
+                    <button class="work_chip" type="button" data-lane-chip="ai" aria-pressed="false">AI imagery</button>
+                    <button class="work_chip" type="button" data-lane-chip="motion" aria-pressed="false">Motion</button>
+                </div>
+            </div>
+            <p class="visually-hidden" data-filter-status aria-live="polite"></p>
+            <ol class="tiles a_grid" aria-labelledby="work-title">
+            <li class="tile is-opaque" id="stmnt-studios" data-lanes="ui" style="--focus: 58% 12%">
+                <a class="tile_link" href="stmnt-studios/">
+                    <span class="tile_media"><img src="images/stmnt-studios-cover-1200.webp" srcset="images/stmnt-studios-cover-1200.webp 1200w, images/stmnt-studios-cover-full.webp 2400w" width="1200" height="750" loading="lazy" decoding="async" sizes="(max-width: 860px) calc(100vw - 40px), 40vw" alt="A near-black 32-inch display in a dark edit suite lit with magenta and cyan neon, showing the live STMNT Studios homepage, with a slim editing keyboard and search dial in front and a clapperboard in the STMNT colours beside headphones."><span class="tile_reveal" aria-hidden="true"><span class="tile_reveal-name">STMNT Studios</span><span class="tile_reveal-what">Website redesign, Webflow build, Google Ads</span></span><span class="tile_tag" aria-hidden="true"><span class="tile_tag-name"><span class="tile_tag-no">01</span>STMNT Studios</span><span class="tile_tag-status">Client · live</span></span></span>
+                    <span class="tile_cap"><span class="tile_no">01</span><span class="tile_name">STMNT Studios</span><span class="tile_what">Website redesign, Webflow build, Google Ads</span><span class="tile_status">Client · <span class="work_row-live">live</span></span><span class="tile_arrow" aria-hidden="true"></span></span>
+                </a>
+            </li>
+            <li class="tile is-opaque" id="stmnt-wear" data-lanes="ui" style="--focus: 56% 50%">
+                <a class="tile_link" href="stmnt-wear/">
+                    <span class="tile_media"><img src="images/stmnt-wear-cover-1200.webp" srcset="images/stmnt-wear-cover-1200.webp 1200w, images/stmnt-wear-cover-full.webp 2400w" width="1200" height="750" loading="lazy" decoding="async" sizes="(max-width: 860px) calc(100vw - 40px), 40vw" alt="A phone showing the live STMNT Wear homepage, lying on a Deep Navy STMNT track jacket with orange piping on a locker-room bench."><span class="tile_reveal" aria-hidden="true"><span class="tile_reveal-name">STMNT Wear</span><span class="tile_reveal-what">UX audit, homepage and product page redesign</span></span><span class="tile_tag" aria-hidden="true"><span class="tile_tag-name"><span class="tile_tag-no">02</span>STMNT Wear</span><span class="tile_tag-status">Client · live</span></span></span>
+                    <span class="tile_cap"><span class="tile_no">02</span><span class="tile_name">STMNT Wear</span><span class="tile_what">UX audit, homepage and product page redesign</span><span class="tile_status">Client · <span class="work_row-live">live</span></span><span class="tile_arrow" aria-hidden="true"></span></span>
+                </a>
+            </li>
+            <li class="tile is-opaque" id="qure-skincare" data-lanes="graphic ai" style="--focus: 46% 62%">
+                <a class="tile_link" href="qure-skincare/">
+                    <span class="tile_media"><img src="images/qure-skincare-cover-1200.webp" srcset="images/qure-skincare-cover-1200.webp 1200w, images/qure-skincare-cover-full.webp 2400w" width="1200" height="750" loading="lazy" decoding="async" sizes="(max-width: 860px) calc(100vw - 40px), 40vw" alt="The black Q-Renew scalp serum bottle lying on white sheets, with hard window light falling across it in bars."><span class="tile_reveal" aria-hidden="true"><span class="tile_reveal-name">Q-Renew Scalp Serum</span><span class="tile_reveal-what">Skincare packaging spec, press file, launch posts</span></span><span class="tile_tag" aria-hidden="true"><span class="tile_tag-name"><span class="tile_tag-no">03</span>Q-Renew Scalp Serum</span><span class="tile_tag-status">Unofficial concept</span></span></span>
+                    <span class="tile_cap"><span class="tile_no">03</span><span class="tile_name">Q-Renew Scalp Serum</span><span class="tile_what">Skincare packaging spec, press file, launch posts</span><span class="tile_status">Unofficial concept</span><span class="tile_arrow" aria-hidden="true"></span></span>
+                </a>
+            </li>
+            <li class="tile is-opaque" id="kvant" data-lanes="graphic ui ai motion" style="--focus: 42% 62%">
+                <a class="tile_link" href="kvant/">
+                    <span class="tile_media"><img src="images/kvant-cover-1200.webp" srcset="images/kvant-cover-1200.webp 1200w, images/kvant-cover-full.webp 2400w" width="1200" height="750" loading="lazy" decoding="async" sizes="(max-width: 860px) calc(100vw - 40px), 40vw" alt="A 1960s-cartoon detective’s desk by a harbour window: a rope with a sounding weight, a fedora, an ashtray, a rolled chart, and a black folder and two business cards carrying the Kvant fedora mark."><span class="tile_reveal" aria-hidden="true"><span class="tile_reveal-name">Kvant</span><span class="tile_reveal-what">Brand identity, live landing page, LinkedIn post</span></span><span class="tile_tag" aria-hidden="true"><span class="tile_tag-name"><span class="tile_tag-no">04</span>Kvant</span><span class="tile_tag-status">Spec assignment</span></span></span>
+                    <span class="tile_cap"><span class="tile_no">04</span><span class="tile_name">Kvant</span><span class="tile_what">Brand identity, live landing page, LinkedIn post</span><span class="tile_status">Spec assignment</span><span class="tile_arrow" aria-hidden="true"></span></span>
+                </a>
+            </li>
+            <li class="tile is-opaque" id="level-bath" data-lanes="graphic ai" style="--focus: 62% 55%">
+                <a class="tile_link" href="level-bath/">
+                    <span class="tile_media"><img src="images/level-bath-cover-1200.webp" srcset="images/level-bath-cover-1200.webp 1200w, images/level-bath-cover-full.webp 2400w" width="1200" height="750" loading="lazy" decoding="async" sizes="(max-width: 860px) calc(100vw - 40px), 40vw" alt="An older woman’s hand holding a grab rail in a curbless walk-in shower, a teal towel on a bench behind her."><span class="tile_reveal" aria-hidden="true"><span class="tile_reveal-name">Level Bath Co.</span><span class="tile_reveal-what">Brand, AI imagery, ad set</span></span><span class="tile_tag" aria-hidden="true"><span class="tile_tag-name"><span class="tile_tag-no">05</span>Level Bath Co.</span><span class="tile_tag-status">Personal concept</span></span></span>
+                    <span class="tile_cap"><span class="tile_no">05</span><span class="tile_name">Level Bath Co.</span><span class="tile_what">Brand, AI imagery, ad set</span><span class="tile_status">Personal concept</span><span class="tile_arrow" aria-hidden="true"></span></span>
+                </a>
+            </li>
+            <li class="tile is-opaque" id="puffy" data-lanes="ai graphic" style="--focus: 50% 68%">
+                <a class="tile_link" href="puffy/">
+                    <span class="tile_media"><img src="images/puffy-cover-1200.webp" srcset="images/puffy-cover-1200.webp 1200w, images/puffy-cover-full.webp 2400w" width="1200" height="750" loading="lazy" decoding="async" sizes="(max-width: 860px) calc(100vw - 40px), 40vw" alt="The Puffy Lux mattress on a low bed in a calm greige bedroom with linen curtains."><span class="tile_reveal" aria-hidden="true"><span class="tile_reveal-name">Puffy Lux</span><span class="tile_reveal-what">AI product imagery, hero and ad</span></span><span class="tile_tag" aria-hidden="true"><span class="tile_tag-name"><span class="tile_tag-no">06</span>Puffy Lux</span><span class="tile_tag-status">Unofficial concept</span></span></span>
+                    <span class="tile_cap"><span class="tile_no">06</span><span class="tile_name">Puffy Lux</span><span class="tile_what">AI product imagery, hero and ad</span><span class="tile_status">Unofficial concept</span><span class="tile_arrow" aria-hidden="true"></span></span>
+                </a>
+            </li>
+            <li class="tile is-opaque" id="ustedi" data-lanes="graphic ui motion" style="--focus: 56% 60%">
+                <a class="tile_link" href="ustedi/">
+                    <span class="tile_media"><img src="images/ustedi-cover-1200.webp" srcset="images/ustedi-cover-1200.webp 1200w, images/ustedi-cover-full.webp 2400w" width="1200" height="750" loading="lazy" decoding="async" sizes="(max-width: 860px) calc(100vw - 40px), 40vw" alt="A bowl of house keys on a hallway sideboard, a hand reaching for it, and a phone beside it showing the dark Uštedi home screen."><span class="tile_reveal" aria-hidden="true"><span class="tile_reveal-name">Uštedi</span><span class="tile_reveal-what">Brand identity, app UI, 146-variable system</span></span><span class="tile_tag" aria-hidden="true"><span class="tile_tag-name"><span class="tile_tag-no">08</span>Uštedi</span><span class="tile_tag-status">Personal concept</span></span></span>
+                    <span class="tile_cap"><span class="tile_no">07</span><span class="tile_name">Uštedi</span><span class="tile_what">Brand identity, app UI, 146-variable system</span><span class="tile_status">Personal concept</span><span class="tile_arrow" aria-hidden="true"></span></span>
+                </a>
+            </li>
+            </ol>
+            <div class="a_intro-end"><p>From 2016 to 2025 I was the only designer at a Zagreb digital agency, taking key visuals for 30+ clients to display, social, web, POS and print. Since 2025 I design and build websites for US clients.</p></div>
+            <p class="work_note">Agency work from 2016 to 2025 is under NDA, so everything here is from 2025 on: live client sites and clearly labelled concepts.</p>
+            <!-- Experience (Petar, 25 Nov: one page, no about/): script.js §16 opens it in place at #experience; without
+                 the script it shows here, under the wall. -->
+            <div class="x_view" id="experience"><div class="x_inner">
+                <div class="x_bar"><a class="work_chip x_back" href="./" data-x-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All work</a></div>
+                <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-figma" viewBox="0 0 24 24"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"/></symbol>
+    <symbol id="i-webflow" viewBox="0 -203.158 1080 1080"><path fill-rule="evenodd" clip-rule="evenodd" d="M1080 0L735.386 673.684H411.695L555.916 394.481H549.445C430.464 548.934 252.942 650.61 -0.000488281 673.684V398.344C-0.000488281 398.344 161.813 388.787 256.938 288.776H-0.000488281V0.0053214H288.771V237.515L295.252 237.489L413.254 0.0053214H631.644V236.009L638.126 235.999L760.555 0H1080Z"/></symbol>
+    <symbol id="i-shopify" viewBox="0 0 24 24"><path d="M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z"/></symbol>
+    <symbol id="i-claude" viewBox="0.4 0.2 93.6 93.6"><path d="M18.7657 62.4437L37.1822 52.1167L37.4857 51.2122L37.1822 50.7085H36.2715L33.1852 50.5208L22.6615 50.2391L13.5545 49.8636L4.70044 49.3942L2.47428 48.9248L0.399902 46.1553L0.602281 44.794L2.47428 43.5266L5.15579 43.7613L11.0754 44.1837L19.98 44.794L26.4055 45.1695L35.9679 46.1553H37.4857L37.6881 45.545L37.1822 45.1695L36.7774 44.794L27.5692 38.5508L17.6021 31.9791L12.3908 28.1769L9.60812 26.2524L8.19147 24.4686L7.58433 20.5256L10.1141 17.7091L13.5545 17.9438L14.4146 18.1785L17.9056 20.8542L25.343 26.6279L35.0572 33.7629L36.4739 34.9364L37.0443 34.5514L37.1316 34.2792L36.4739 33.1996L31.212 23.6706L25.596 13.9539L23.0663 9.91695L22.4086 7.52296C22.1538 6.51831 22.0038 5.68714 22.0038 4.65957L24.8877 0.716544L26.5067 0.200195L30.4025 0.716544L32.0215 2.12477L34.4501 7.66379L38.3458 16.3478L44.4172 28.1769L46.188 31.6975L47.1493 34.9364L47.5035 35.9222H48.1106V35.3589L48.6166 28.6933L49.5273 20.5256L50.438 10.0108L50.7415 7.05356L52.2088 3.48605L55.1433 1.56148L57.42 2.64112L59.292 5.31674L59.039 7.05356L57.926 14.2824L55.7504 25.5952L54.3337 33.1996H55.1433L56.1046 32.2138L59.9497 27.1442L66.3752 19.0704L69.2085 15.8784L72.5478 12.3579L74.6728 10.668H78.7203L81.6548 15.0804L80.3394 19.6337L76.1906 24.8911L72.7502 29.3504L67.8172 35.9595L64.7562 41.2734L65.0307 41.7118L65.7681 41.6489L76.8989 39.255L82.9197 38.1753L90.1041 36.9549L93.3422 38.457L93.6963 40.006L92.4315 43.151L84.7411 45.0287L75.7353 46.8594L62.3244 50.0164L62.1759 50.1358L62.3512 50.3958L68.399 50.9432L70.9794 51.084H77.3037L89.0922 51.9759L92.1785 53.9944L93.9999 56.4822L93.6963 58.4068L88.9404 60.8008L82.5655 59.2987L67.6401 55.7312L62.5301 54.4638H61.8217V54.8862L66.0717 59.064L73.9139 66.1051L83.6786 75.2116L84.1845 77.4648L82.9197 79.2485L81.6042 79.0608L73.0032 72.5829L69.6639 69.6726L62.1759 63.3356H61.67V63.9928L63.3902 66.5276L72.5478 80.2812L73.0032 84.5059L72.3454 85.8672L69.9675 86.7121L67.3871 86.2427L61.9735 78.6852L56.4587 70.2359L52.0064 62.6315L51.4687 62.971L48.8189 91.2654L47.6047 92.7206L44.7714 93.8002L42.3934 92.0164L41.1286 89.1061L42.3934 83.3324L43.9113 75.8219L45.1255 69.8604L46.2386 62.4437L46.9184 59.9661L46.8583 59.8003L46.3153 59.8916L40.7238 67.5603L32.2239 79.0608L25.4948 86.2427L23.8758 86.8999L21.0931 85.4447L21.3461 82.863L22.9145 80.5629L32.2239 68.7338L37.8399 61.3641L41.4594 57.1337L41.4242 56.5218L41.2244 56.5048L16.489 72.6299L12.0873 73.1932L10.1647 71.4094L10.4176 68.4991L11.3283 67.5603L18.7657 62.4437Z"/></symbol>
+    <symbol id="i-google-ads" viewBox="0 0 24 24"><path d="M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"/></symbol>
+    <symbol id="i-search-console" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M14.81 21.66 19.75 21.64 20.35 21.55 21.07 21.33 21.53 21.13 21.94 20.88 22.3 20.61 22.73 20.21 23.17 19.65 23.41 19.27 23.63 18.8 23.79 18.35 23.94 17.66 23.99 17.01 23.99 4.64 23.9 3.77 23.76 3.23 23.45 2.47 23.18 2.02 22.79 1.54 22.32 1.08 21.9 0.76 21.18 0.38 20.69 0.2 19.82 0.03 19.37 0 18.92 0.03 18.45 0.1 18.01 0.21 17.58 0.37 17.18 0.56 16.8 0.79 16.42 1.06 15.79 1.71 15.52 2.07 15.29 2.45 15.09 2.87 14.94 3.32 14.77 4.13 14.75 4.69 14.75 21.53 14.76 21.62ZM13.55 21.66 13.65 21.64 13.68 21.55 13.68 6.5 13.64 6.4 13.47 6.38 12.57 6.47 12.12 6.58 11.65 6.75 10.85 7.19 10.4 7.55 10 7.95 9.64 8.42 9.42 8.79 9.22 9.2 9.06 9.64 8.94 10.1 8.89 10.5 8.86 11.49 8.9 11.64 9.64 11.95 10.4 12.41 10.85 12.76 11.42 13.34 11.95 14.06 12.19 14.51 12.47 15.18 12.64 15.76 12.77 16.54 12.79 17.12 12.72 17.9 12.56 18.67 12.37 19.18 11.99 19.96 11.7 20.39 11.22 20.97 11.2 21.04 11.3 21.12 11.65 21.29 12.19 21.48 12.97 21.63ZM0.63 23.88 0.83 23.96 1.03 23.97 1.21 23.92 1.41 23.8 4.41 20.83 5.28 21.28 5.79 21.47 6.67 21.64 7.54 21.64 8.43 21.47 9.22 21.15 9.75 20.82 10.38 20.3 10.67 19.98 10.94 19.62 11.18 19.22 11.37 18.8 11.53 18.37 11.63 17.95 11.7 17.48 11.72 17.03 11.63 16.14 11.53 15.71 11.36 15.27 11.18 14.89 10.94 14.48 10.67 14.11 10.33 13.75 9.66 13.2 8.86 12.77 7.99 12.51 7.09 12.43 6.22 12.51 5.33 12.78 4.52 13.22 3.81 13.81 3.28 14.46 2.86 15.22 2.66 15.8 2.51 16.59 2.5 17.41 2.58 17.97 2.82 18.78 3.18 19.47 3.19 19.56 0.27 22.49 0.11 22.69 0.02 22.96 0.02 23.18 0.08 23.32 0.23 23.54 0.47 23.78Z"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.51 0.24 2.27 0.39 2.09 0.63 1.97 1.25 1.98 13.11 2 13.69 2.1 14.1 2.27 14.41 2.7 14.92 11.16 23.47 11.74 23.9 12.02 23.95 12.26 23.91 12.8 23.52 21.32 14.91 21.9 14.14 22 13.76 22.03 13.18 22.03 1.42 21.94 0.7 21.76 0.43 21.49 0.24 21.21 0.16 20.63 0.12 3.57 0.12 2.89 0.14Z"/></symbol>
+    <symbol id="i-flora" viewBox="64.001 64.002 127.999 127.999"><g transform="translate(66.0588 61.3292) scale(2.225700)"><path d="M0 44.2691C0 36.7919 6.06146 30.7305 13.5387 30.7305V30.7305C21.0159 30.7305 27.0773 36.7919 27.0773 44.2691V44.6327C27.0773 52.3108 20.853 58.535 13.175 58.535H0V44.2691Z"/><path d="M55.6602 58.7104H42.4851C34.8071 58.7104 28.5828 52.4862 28.5828 44.8082V44.4445C28.5828 36.9674 34.6443 30.9059 42.1215 30.9059V30.9059C49.5987 30.9059 55.6602 36.9674 55.6602 44.4445V58.7104Z"/><path d="M55.6602 15.642C55.6602 23.1192 49.5987 29.1807 42.1215 29.1807V29.1807C34.6443 29.1807 28.5828 23.1192 28.5828 15.642V15.2784C28.5828 7.60037 34.8071 1.37611 42.4851 1.37611H55.6602V15.642Z"/><path d="M0 1.20068L13.175 1.20068C20.8531 1.20068 27.0773 7.42494 27.0773 15.103V15.4666C27.0773 22.9438 21.0159 29.0052 13.5387 29.0052V29.0052C6.06146 29.0052 0 22.9438 0 15.4666L0 1.20068Z"/></g></symbol>
+    <symbol id="i-affinity" viewBox="-15.319 1.689 280.086 280.086"><path d="M115.262,224.021c-18.718,0-30.627-11.355-30.627-25.759c0-61.635,162.083-73.975,162.083-139.431
+	c0-39.931-46.255-57.142-105.3-57.142c-35.916,0-76.528,6.648-114.243,18.543v78.086c55.581-40.482,117.336-57.812,157.113-57.812
+	c25.012,0,41.984,6.979,41.984,19.483c0,51.517-223.541,43.354-223.542,154.672c0,42.668,29.339,67.114,70.617,67.114
+	c62.436,0,109.662-60.676,144.992-134.637l7.158,2.571c-18.607,45.198-57.113,94.757-64.613,126.614h80.382V111.506h-18.565
+	C195.754,170.062,156.265,224.021,115.262,224.021z"/></symbol>
+    <symbol id="i-html5" viewBox="0 0 24 24"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></symbol>
+    <symbol id="i-css" viewBox="0 0 24 24"><path d="M0 0v20.16A3.84 3.84 0 0 0 3.84 24h16.32A3.84 3.84 0 0 0 24 20.16V3.84A3.84 3.84 0 0 0 20.16 0Zm14.256 13.08c1.56 0 2.28 1.08 2.304 2.64h-1.608c.024-.288-.048-.6-.144-.84-.096-.192-.288-.264-.552-.264-.456 0-.696.264-.696.84-.024.576.288.888.768 1.08.72.288 1.608.744 1.92 1.296q.432.648.432 1.656c0 1.608-.912 2.592-2.496 2.592-1.656 0-2.4-1.032-2.424-2.688h1.68c0 .792.264 1.176.792 1.176.264 0 .456-.072.552-.24.192-.312.24-1.176-.048-1.512-.312-.408-.912-.6-1.32-.816q-.828-.396-1.224-.936c-.24-.36-.36-.888-.36-1.536 0-1.44.936-2.472 2.424-2.448m5.4 0c1.584 0 2.304 1.08 2.328 2.64h-1.608c0-.288-.048-.6-.168-.84-.096-.192-.264-.264-.528-.264-.48 0-.72.264-.72.84s.288.888.792 1.08c.696.288 1.608.744 1.92 1.296.264.432.408.984.408 1.656.024 1.608-.888 2.592-2.472 2.592-1.68 0-2.424-1.056-2.448-2.688h1.68c0 .744.264 1.176.792 1.176.264 0 .456-.072.552-.24.216-.312.264-1.176-.048-1.512-.288-.408-.888-.6-1.32-.816-.552-.264-.96-.576-1.2-.936s-.36-.888-.36-1.536c-.024-1.44.912-2.472 2.4-2.448m-11.031.018c.711-.006 1.419.198 1.839.63.432.432.672 1.128.648 1.992H9.336c.024-.456-.096-.792-.432-.96-.312-.144-.768-.048-.888.24-.12.264-.192.576-.168.864v3.504c0 .744.264 1.128.768 1.128a.65.65 0 0 0 .552-.264c.168-.24.192-.552.168-.84h1.776c.096 1.632-.984 2.712-2.568 2.688-1.536 0-2.496-.864-2.472-2.472v-4.032c0-.816.24-1.44.696-1.848.432-.408 1.146-.624 1.857-.63"/></symbol>
+    <symbol id="i-chrome" viewBox="0 0 24 24"><path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-5.344 9.257c.206.01.413.016.621.016 6.627 0 12-5.373 12-12 0-1.54-.29-3.011-.818-4.364zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728Z"/></symbol>
+    <symbol id="i-ffmpeg" viewBox="0 0 24 24"><path d="M21.72 17.91V6.5l-.53-.49L9.05 18.52l-1.29-.06L24 1.53l-.33-.95-11.93 1-5.75 6.6v-.23l4.7-5.39-1.38-.77-9.11.77v2.85l1.91.46v.01l.19-.01-.56.66v10.6c.609-.126 1.22-.241 1.83-.36L14.12 5.22l.83-.04L0 21.44l9.67.82 1.35-.77 6.82-6.74v2.15l-5.72 5.57 11.26.95.35-.94v-3.16l-3.29-.18c.434-.403.858-.816 1.28-1.23z"/></symbol>
+    <symbol id="i-gemini" viewBox="0 0 24 24"><path d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></symbol>
+    <symbol id="i-photoshop" viewBox="0 0 24 24"><path d="M9.85 8.42c-.37-.15-.77-.21-1.18-.2-.26 0-.49 0-.68.01-.2-.01-.34 0-.41.01v3.36c.14.01.27.02.39.02h.53c.39 0 .78-.06 1.15-.18.32-.09.6-.28.82-.53.21-.25.31-.59.31-1.03.01-.31-.07-.62-.23-.89-.17-.26-.41-.46-.7-.57zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.899c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.391 11.65c-.399.56-.959.98-1.609 1.22-.68.25-1.43.34-2.25.34-.24 0-.4 0-.5-.01s-.24-.01-.43-.01v3.209c.01.07-.04.131-.11.141H5.52c-.08 0-.12-.041-.12-.131V6.42c0-.07.03-.11.1-.11.17 0 .33 0 .56-.01.24-.01.49-.01.76-.02s.56-.01.87-.02c.31-.01.61-.01.91-.01.82 0 1.5.1 2.06.31.5.17.96.45 1.34.82.32.32.57.71.73 1.14.149.42.229.85.229 1.3.001.86-.199 1.57-.6 2.13zm7.091 3.89c-.28.4-.671.709-1.12.891-.49.209-1.09.318-1.811.318-.459 0-.91-.039-1.359-.129-.35-.061-.7-.17-1.02-.32-.07-.039-.121-.109-.111-.189v-1.74c0-.029.011-.07.041-.09.029-.02.06-.01.09.01.39.23.8.391 1.24.49.379.1.779.15 1.18.15.38 0 .65-.051.83-.141.16-.07.27-.24.27-.42 0-.141-.08-.27-.24-.4-.16-.129-.489-.279-.979-.471-.51-.18-.979-.42-1.42-.719-.31-.221-.569-.51-.761-.85-.159-.32-.239-.67-.229-1.021 0-.43.12-.84.341-1.21.25-.4.619-.72 1.049-.92.469-.239 1.059-.349 1.769-.349.41 0 .83.03 1.24.09.3.04.59.12.86.23.039.01.08.05.1.09.01.04.02.08.02.12v1.63c0 .04-.02.08-.05.1-.09.02-.14.02-.18 0-.3-.16-.62-.27-.96-.34-.37-.08-.74-.13-1.12-.13-.2-.01-.41.02-.601.07-.129.03-.24.1-.31.2-.05.08-.08.18-.08.27s.04.18.101.26c.09.11.209.2.34.27.229.12.47.23.709.33.541.18 1.061.43 1.541.73.33.209.6.49.789.83.16.318.24.67.23 1.029.011.471-.129.94-.389 1.331z"/></symbol>
+    <symbol id="i-illustrator" viewBox="0 0 24 24"><path d="M10.53 10.73c-.1-.31-.19-.61-.29-.92-.1-.31-.19-.6-.27-.89-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.14.51-.29.98-.44 1.4h2.54c-.06-.211-.14-.46-.23-.721-.09-.269-.18-.559-.27-.859zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zM14.7 16.83h-2.091c-.069.01-.139-.04-.159-.11l-.82-2.38H7.91l-.76 2.35c-.02.09-.1.15-.19.141H5.08c-.11 0-.14-.061-.11-.18L8.19 7.38c.03-.1.06-.21.1-.33.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.08 0 .12.03.13.08l3.65 10.3c.03.109 0 .16-.1.16zm3.4-.15c0 .11-.039.16-.129.16H16.01c-.1 0-.15-.061-.15-.16v-7.7c0-.1.041-.14.131-.14h1.98c.09 0 .129.05.129.14v7.7zm-.209-9.03c-.231.24-.571.37-.911.35-.33.01-.65-.12-.891-.35-.23-.25-.35-.58-.34-.92-.01-.34.12-.66.359-.89.242-.23.562-.35.892-.35.391 0 .689.12.91.35.22.24.34.56.33.89.01.34-.11.67-.349.92z"/></symbol>
+    <symbol id="i-indesign" viewBox="0 0 24 24"><path d="M4.25.3C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm11.31 5.13h2.03c.05-.01.09.03.1.07v9.54c0 .18.01.38.02.6.02.21.03.41.04.58 0 .07-.03.13-.1.16-.52.22-1.07.38-1.63.48-.5.09-1.02.14-1.54.14-.74.01-1.48-.14-2.15-.45-.63-.29-1.15-.77-1.51-1.36-.37-.61-.55-1.37-.55-2.28-.01-.74.18-1.47.55-2.11.38-.65.93-1.19 1.59-1.55.7-.39 1.54-.58 2.53-.58.05 0 .12 0 .21.01s.19.01.31.02V5.54c0-.07.03-.11.1-.11zm-8.93.86h1.95c.06-.01.12.03.13.1.01.01.01.02.01.03v10.26c0 .11-.05.16-.14.16H6.62c-.09 0-.13-.05-.13-.16V6.42c0-.09.05-.13.14-.13zm8.23 4.24c-.39 0-.78.08-1.13.26-.34.17-.63.42-.85.74-.22.32-.33.75-.33 1.27-.01.35.05.7.17 1.03.1.27.25.51.45.71.19.18.42.32.68.4.27.09.55.13.83.13.15 0 .29-.01.42-.02.13.01.25-.01.36-.05v-4.4c-.09-.02-.18-.04-.27-.05-.11-.01-.22-.02-.33-.02z"/></symbol>
+    <symbol id="i-premiere" viewBox="0 0 24 24"><path d="M10.15 8.42a2.93 2.93 0 00-1.18-.2 13.9 13.9 0 00-1.09.02v3.36l.39.02h.53c.39 0 .78-.06 1.15-.18.32-.09.6-.28.82-.53.21-.25.31-.59.31-1.03a1.45 1.45 0 00-.93-1.46zM19.75.3H4.25A4.25 4.25 0 000 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.09 11.65c-.4.56-.96.98-1.61 1.22-.68.25-1.43.34-2.25.34l-.5-.01-.43-.01v3.21a.12.12 0 01-.11.14H5.82c-.08 0-.12-.04-.12-.13V6.42c0-.07.03-.11.1-.11l.56-.01.76-.02.87-.02.91-.01c.82 0 1.5.1 2.06.31.5.17.96.45 1.34.82.32.32.57.71.73 1.14.15.42.23.85.23 1.3 0 .86-.2 1.57-.6 2.13zm6.82-3.15v1.95c0 .08-.05.11-.16.11a4.35 4.35 0 00-1.92.37c-.19.09-.37.21-.51.37v5.1c0 .1-.04.14-.13.14h-1.97a.14.14 0 01-.16-.12v-5.58l-.01-.75-.02-.78c0-.23-.02-.45-.04-.68a.1.1 0 01.07-.11h1.78c.1 0 .18.07.2.16a3.03 3.03 0 01.13.92c.3-.35.67-.64 1.08-.86a3.1 3.1 0 011.52-.39c.07-.01.13.04.14.11v.04z"/></symbol>
+    <symbol id="i-after-effects" viewBox="0 0 24 24"><path d="M8.54 10.73c-.1-.31-.19-.61-.29-.92s-.19-.6-.27-.89c-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.13.51-.29.98-.44 1.4h2.54c-.06-.21-.14-.46-.23-.72-.09-.27-.18-.56-.27-.86zm8.58-.29c-.55-.03-1.07.26-1.33.76-.12.23-.19.47-.22.72h2.109c.26 0 .45 0 .57-.01.08-.01.16-.03.23-.08v-.1c0-.13-.021-.25-.061-.37-.178-.56-.708-.94-1.298-.92zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.04 16.511h-2.09c-.07.01-.14-.041-.16-.11l-.82-2.4H5.92l-.76 2.36c-.02.09-.1.15-.19.14H3.09c-.11 0-.14-.06-.11-.18L6.2 7.39c.03-.1.06-.19.1-.31.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.07 0 .12.03.13.08l3.65 10.25c.03.11.001.161-.1.161zm7.851-3.991c-.021.189-.031.33-.041.42-.01.07-.069.13-.14.13-.06 0-.17.01-.33.021-.159.02-.35.029-.579.029-.23 0-.471-.04-.73-.04h-3.17c.039.31.14.62.31.89.181.271.431.48.729.601.4.17.841.26 1.281.25.35-.011.699-.04 1.039-.11.311-.039.61-.119.891-.23.05-.039.08-.02.08.08v1.531c0 .039-.01.08-.021.119-.021.03-.04.051-.069.07-.32.14-.65.24-1 .3-.471.09-.94.13-1.42.12-.761 0-1.4-.12-1.92-.35-.49-.211-.921-.541-1.261-.95-.319-.39-.55-.83-.69-1.31-.14-.471-.209-.961-.209-1.461 0-.539.08-1.07.25-1.59.16-.5.41-.96.75-1.37.33-.4.739-.72 1.209-.95.471-.23 1.03-.31 1.67-.31.531-.01 1.06.09 1.55.31.41.18.77.45 1.05.8.26.34.47.72.601 1.14.129.4.189.81.189 1.22 0 .24-.01.45-.019.64z"/></symbol>
+    <symbol id="i-openai" viewBox="0 0 24 24"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></symbol>
+    <symbol id="i-firefly" viewBox="0 -1 56 56"><path fill-rule="evenodd" d="M9.91 0H46.09A9.91 9.91 0 0 1 56 9.91V44.09A9.91 9.91 0 0 1 46.09 54H9.91A9.91 9.91 0 0 1 0 44.09V9.91A9.91 9.91 0 0 1 9.91 0ZM21.57,37.57c0,.22-.1.32-.32.32h-4.57c-.18,0-.25-.13-.25-.32V13.94c0-.21.07-.29.28-.29h14.65c.25,0,.31.07.35.31l.41,3.99c.04.22-.07.32-.31.32h-10.24v5.62h9.23c.21,0,.31.07.31.29v4.04c0,.22-.11.29-.29.29h-9.25v9.06ZM34.86,19.81c0-.21.1-.31.31-.31h4.55c.24,0,.31.06.31.3v17.74c0,.24-.07.34-.34.34h-4.46c-.25,0-.37-.11-.37-.35v-17.73ZM38.56,15.5l2.26.51c.89.2,1.51-.86.89-1.53l-1.57-1.7c-.21-.22-.29-.53-.22-.83l.51-2.26c.2-.89-.87-1.5-1.54-.88l-1.7,1.57c-.22.21-.54.29-.83.22l-2.26-.51c-.89-.2-1.51.86-.89,1.53l1.57,1.7c.21.22.29.53.22.83l-.51,2.26c-.2.89.87,1.5,1.54.88l1.7-1.57c.22-.21.54-.29.83-.22Z"/></symbol>
+    <symbol id="i-midjourney" viewBox="96 96 832 832"><g fill="none" stroke="currentColor" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"><path d="m 174,794 c 20,0 50,-42 85,-48 c 20,0 35,42 85,48 c 35,0 50,-42 85,-42 c 35,0 50,42 85,42 c 35,0 50,-42 85,-42 c 35,0 50,42 85,42 c 35,0 50,-42 85,-42 c 35,0 50,42 85,42"/><path d="M 242.4,752.2 L 219.5,708.4 L 809.5,670.4 C 763.1,712.6 703.5,746.8 643.2,774.8"/><path d="M 454.4,300.4 C 554.8,331.1 695.2,479.4 743,638.8 C 716.8,628.5 697.2,618 660.4,627.4 C 624.8,497.9 561.1,374.2 454.4,300.4 z"/><path d="M 267.7,229.5 C 396.3,284.5 572.7,437.6 605.1,641.5 C 456.8,581.7 343.9,613.6 265.3,662.1 C 385.2,509.7 331.4,336.4 267.7,229.5 z"/></g></symbol>
+    <symbol id="i-ideogram" viewBox="0 0 36 36"><path fill-rule="evenodd" d="M13.1807 15.3774C13.1807 15.2753 13.2502 15.1859 13.3509 15.1618C14.9673 14.7929 15.2976 13.9898 15.2976 12.8477C15.2976 6.75946 10.3507 13.4734 10.3507 8.93169C10.3507 5.84006 15.9328 10.342 15.9328 7.69447C15.9328 5.99755 12.8178 4.67945 12.028 4.10483C11.5218 3.73593 10.9306 3.04354 11.4736 2.43628C11.9259 1.93118 12.6377 2.02908 12.9922 2.5881C13.3991 3.23083 13.7933 4.1857 14.6638 4.09064C16.7297 3.86504 15.5585 1.25298 14.5788 0.496739C13.4289 -0.391449 11.7288 0.0455505 10.6314 0.800369C9.43471 1.62187 9.08166 3.16556 7.91616 4.00976C7.15618 4.55885 6.08426 4.73621 5.18533 5.02139C3.39738 5.59034 1.61511 6.58211 0.658044 8.13856C-0.48902 10.0043 -0.148729 12.7143 1.77533 14.0437C2.97911 14.8752 7.1264 15.5321 7.14484 12.7725C7.15192 11.6828 6.68402 10.5931 4.30483 12.0106C2.47576 13.1016 2.31412 9.54888 3.00747 8.70751C4.21834 7.23902 4.45654 10.1703 6.47843 9.24667C8.22951 8.44645 2.73807 6.19618 8.65204 6.34516C11.8465 6.42462 6.82014 8.55712 8.25645 11.6715C9.34396 14.0295 12.883 10.6059 11.1603 13.3655C10.9745 13.6635 10.725 14.0707 10.4995 14.4396C10.1493 15.0142 10.1493 15.7449 10.4995 16.3181C10.725 16.687 10.9731 17.0928 11.1603 17.3922C12.8844 20.1504 9.34396 16.7267 8.25645 19.0848C6.82014 22.1992 11.8465 24.3317 8.65204 24.4111C2.73807 24.5601 8.22809 22.3098 6.47843 21.5096C4.45796 20.586 4.21834 23.5173 3.00747 22.0488C2.31412 21.2074 2.47576 17.6561 4.30483 18.7457C6.68402 20.1632 7.15192 19.0721 7.14484 17.9838C7.12499 15.2242 2.97911 15.8811 1.77533 16.7126C-0.148729 18.042 -0.48902 20.752 0.658044 22.6177C1.61511 24.1742 3.3988 25.166 5.18533 25.7349C6.08426 26.0215 7.15618 26.1974 7.91616 26.748C9.08166 27.5907 9.43471 29.1358 10.6314 29.9573C11.7303 30.7107 13.4289 31.1492 14.5788 30.261C15.5585 29.5033 16.7297 26.8913 14.6638 26.6657C13.7933 26.5706 13.3991 27.5269 12.9922 28.1682C12.6377 28.7272 11.9245 28.8251 11.4736 28.32C10.9306 27.7113 11.5204 27.0204 12.028 26.6515C12.8178 26.0783 15.9328 24.7588 15.9328 23.0618C15.9328 20.4143 10.3507 24.9148 10.3507 21.8246C10.3507 17.2843 15.2976 23.9968 15.2976 17.9086C15.2976 16.7651 14.9673 15.962 13.3509 15.5945C13.2516 15.5718 13.1807 15.4824 13.1807 15.3803V15.3774ZM20.3665 15.3774C20.3665 15.4796 20.2957 15.569 20.1964 15.5931C18.58 15.962 18.2511 16.7651 18.2511 17.9072C18.2511 23.9954 23.1981 17.2815 23.1981 21.8232C23.1981 24.9148 17.6159 20.4129 17.6159 23.0604C17.6159 24.7573 20.7309 26.0754 21.5207 26.6501C22.0269 27.0189 22.6181 27.7113 22.0751 28.3186C21.6228 28.8237 20.911 28.7244 20.5565 28.1668C20.1496 27.5241 19.7554 26.5692 18.8849 26.6642C16.819 26.8898 17.9902 29.5019 18.9699 30.2581C20.1198 31.1463 21.8199 30.7093 22.9173 29.9545C24.114 29.133 24.4671 27.5893 25.6325 26.7451C26.3925 26.196 27.4644 26.0187 28.3634 25.7335C30.1499 25.1645 31.9336 24.1742 32.8907 22.6163C34.0377 20.7506 33.6989 18.0406 31.7734 16.7111C30.5696 15.8797 26.4223 15.2228 26.4039 17.9824C26.3954 19.0721 26.8647 20.1617 29.2439 18.7443C31.0729 17.6532 31.2346 21.206 30.5427 22.0474C29.3318 23.5159 29.0936 20.5846 27.0717 21.5082C25.3206 22.3084 30.8106 24.5573 24.8967 24.4097C21.7022 24.3303 26.7286 22.1978 25.2923 19.0834C24.2047 16.7253 20.6657 20.149 22.3884 17.3893C22.5742 17.0914 22.8237 16.6842 23.0492 16.3153C23.3994 15.7407 23.3994 15.01 23.0492 14.4368C22.8237 14.0679 22.5756 13.6621 22.3884 13.3627C20.6643 10.6045 24.2047 14.0281 25.2923 11.67C26.7286 8.5557 21.7022 6.4232 24.8967 6.34374C30.8106 6.19476 25.3206 8.44503 27.0717 9.24525C29.0922 10.1689 29.3318 7.2376 30.5427 8.70609C31.236 9.54746 31.0744 13.0988 29.2439 12.0091C26.8647 10.5917 26.3968 11.6828 26.4039 12.771C26.4223 15.5307 30.5696 14.8738 31.7734 14.0423C33.6974 12.7129 34.0377 10.0029 32.8907 8.13714C31.9336 6.58069 30.1499 5.58892 28.3634 5.01997C27.4644 4.73337 26.3925 4.55743 25.6325 4.00693C24.4671 3.16414 24.114 1.61903 22.9173 0.797531C21.8185 0.0441318 20.1198 -0.394287 18.9699 0.493901C17.9902 1.25156 16.819 3.86362 18.8849 4.08922C19.7554 4.18428 20.1496 3.22799 20.5565 2.58668C20.911 2.02766 21.6242 1.92976 22.0751 2.43486C22.6181 3.04354 22.0283 3.73451 21.5207 4.10341C20.7309 4.67662 17.6159 5.99613 17.6159 7.69305C17.6159 10.3406 23.1981 5.84006 23.1981 8.93027C23.1981 13.4705 18.2511 6.75804 18.2511 12.8462C18.2511 13.9898 18.58 14.7929 20.1964 15.1604C20.2957 15.1831 20.3665 15.2724 20.3665 15.3746V15.3774Z"/></symbol>
+    <symbol id="i-topaz" viewBox="0 2 16 16"><path d="M1.000 12.282h4.616v4.616h-4.616ZM5.629 7.666h4.616v4.616h-4.616ZM10.266 3.000h4.616v4.616h-4.616Z"/></symbol>
+    <symbol id="i-bfl" viewBox="28 28 204 204"><path d="M172.047 119.966H172.045V149.393L148.793 182.239V199.317H94.7969L94.7959 199.318H73.9072L73.9082 199.317H32L130.27 60.9777L172.047 119.966ZM228.407 199.316H195.431V182.303L172.047 149.393V119.965L228.407 199.316ZM65.1064 182.238H86.0381L130.268 119.966H151.156L106.927 182.238H127.917L172.044 119.966H151.158L130.27 90.5373L65.1064 182.238Z"/></symbol>
+    <symbol id="i-ultramock" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M9.69 0.02 7.2 0.96 5.3 2 3.57 3.39 2.14 5.07 1.13 6.84 0.02 9.69 0.02 14.02 1.05 16.8 1.89 18.31 4.43 21.13 6.2 22.32 8.16 23.17 12.11 23.84 14.39 23.49 16.67 22.75 18.61 21.68 20.7 19.84 22.07 17.97 22.91 16.3 23.52 14.25 23.82 11.66 23.2 8.25 22.48 6.52 21.17 4.48 19.36 2.66 16.87 1.11 14.06 0.02ZM9.89 1.56 7.84 2.24 6.08 3.2 4.12 4.98 3.07 6.37 2.2 8.06 1.71 9.84 1.55 12.2 1.84 14.34 2.3 15.23 3.16 15.7 10.07 15.77 11.15 16.07 11.72 16.61 11.99 17.25 12.2 21.26 12.98 22.08 14.16 22.16 16.48 21.4 18.85 19.84 21.01 17.3 21.51 16.34 21.58 15.57 21.19 14.89 20.39 14.51 13.89 14.44 13.02 14.17 12.48 13.71 12.05 12.52 11.98 2.8 11.25 1.7Z"/></symbol></svg>
+                <section class="about wrap" aria-labelledby="experience-title">
+                <h2 class="about_title" id="experience-title" tabindex="-1">Experience</h2>
+                <div class="about_grid">
+                <div class="about_block">
+                <h3>Work</h3>
+                <ul class="cv_list">
+                <li><span class="cv_when">2025–now</span><span class="cv_what"><b>Web &amp; UI Designer, independent (91EDITION)</b>Zagreb, remote for US clients: STMNT Studios and STMNT Wear (live), Silvarra Blue Ridge (in staging, not launched yet).</span></li>
+                <li><span class="cv_when">2016–2025</span><span class="cv_what"><b>Graphic Designer, Promosapiens</b>A Zagreb digital marketing agency. The only designer in a fully remote team of ten: key visuals for 30+ clients, mainly FMCG and pharma, taken to display, social, web, POS and print, plus brand identities, a few websites and a mobile-app UI. Client names are under NDA: a global beverage brand, one of Croatia’s largest food groups, a multinational pharmaceutical company.</span></li>
+                <li><span class="cv_when">2010–2016</span><span class="cv_what"><b>Freelance logo and identity design</b>For small businesses. Also Assistant Wedding Photographer at Mihoci Studios,&nbsp;2015–16.</span></li>
+                </ul>
+                <h3 class="about_sub">Education and languages</h3>
+                <div class="about_text">
+                <p>MSc Information and Communication Systems (2015) and BSc Informatics (2012), Faculty of Informatics and Digital Technologies, University of Rijeka.</p>
+                <p>Croatian (native) · English (C2, EFSET 74).</p>
+                </div>
+                </div>
+                <div class="about_block">
+                <h3>What I work with</h3>
+                <ul class="cv_list">
+                <li data-tools="figma|Figma, pen|Pen, affinity|Affinity, photoshop|Photoshop, illustrator|Illustrator, indesign|InDesign"><span class="cv_when">Design</span><span class="cv_what">Figma (variables and modes, components, auto layout), Pen.dev, Affinity, Photoshop, Illustrator, InDesign</span></li>
+                <li data-tools="webflow|Webflow, shopify|Shopify, html5|HTML, css|CSS, pen|Pen, google-ads|Google Ads, search-console|Search Console"><span class="cv_when">Web</span><span class="cv_what">Webflow (CMS, interactions), Shopify themes, HTML and CSS, Pen; Google Ads (search) and SEO</span></li>
+                <li data-tools="indesign|InDesign, illustrator|Illustrator, photoshop|Photoshop, affinity|Affinity"><span class="cv_when">Print</span><span class="cv_what">Press-ready posters, POS and multi-page catalogues; POS artwork on printers’ die-lines, on-pack promotions, label and pack adaptations</span></li>
+                <li data-tools="claude|Claude Code, flora|FLORA, openai|GPT Image, gemini|Nano Banana, bfl|FLUX, ideogram|Ideogram, topaz|Topaz, midjourney|Midjourney, firefly|Firefly"><span class="cv_when">AI</span><span class="cv_what">FLORA (GPT Image, Nano Banana, FLUX, Ideogram, Topaz), Midjourney, Firefly, Claude Code; generation cost tracked per project</span></li>
+                <li data-tools="claude|Claude Code, html5|HTML, chrome|Headless Chrome, ffmpeg|FFmpeg, figma|Figma, ultramock|Ultramock, premiere|Premiere Pro, after-effects|After Effects"><span class="cv_when">Motion</span><span class="cv_what">Loops rendered from code (HTML, headless Chrome, ffmpeg); app promos keyframed in Figma and animated in Ultramock; Premiere Pro, After Effects basics</span></li>
+                </ul>
+                </div>
+                </div>
+                </section>
+            </div></div>
+            <footer class="footer wrap" id="contact">
+        <div class="footer_inner">
+            <p class="footer_cta">Let’s talk.</p>
+            <p class="footer_line">Open to full-time roles, hybrid in Zagreb or remote, and I can start right away. The fastest way to reach me is email.</p>
+            <ul class="footer_links">
+                <li><a class="link" href="mailto:peter.zivkovic@gmail.com">peter.zivkovic@gmail.com</a></li>
+                <li><a class="link" href="https://www.linkedin.com/in/petarz/" target="_blank" rel="noopener">linkedin.com/in/petarz<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            </ul>
+            <p class="footer_small">© 2026 Petar Živković, a brand and digital designer in Zagreb, Croatia. Concept work is labelled as such, and agency clients stay under NDA.</p>
+        </div>
+    </footer>
+        </main>
+    </div>
+    <script src="js/script.js?v=3.11.3" defer></script>
+</body>
+</html>
