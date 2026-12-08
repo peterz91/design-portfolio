@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Every open: a spec launch campaign for Databento · Petar Živković</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0A36">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="A launch campaign for Asia-Pacific market data on Databento: a 30-second film and everything around it. Unofficial concept · not affiliated with Databento.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Every open: a spec launch campaign for Databento">
+<meta property="og:description" content="A launch campaign for Asia-Pacific market data on Databento: a 30-second film and everything around it. Unofficial concept · not affiliated with Databento.">
+<meta property="og:image" content="https://peterz91.github.io/design-portfolio/every-open/images/og-every-open.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;500&amp;family=Inter:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="css/every-open.css">
+<noscript><style>.bar_bg{opacity:1}.clip[data-poster="media/cut-16x9-poster.webp"]{background-image:url("media/cut-16x9-poster.webp")}.clip[data-poster="media/cut-1x1-poster.webp"]{background-image:url("media/cut-1x1-poster.webp")}.clip[data-poster="media/cut-9x16-poster.webp"]{background-image:url("media/cut-9x16-poster.webp")}.clip[data-poster="media/loop-1x1-poster.webp"]{background-image:url("media/loop-1x1-poster.webp")}.clip[data-poster="media/morph-slow-poster.webp"]{background-image:url("media/morph-slow-poster.webp")}.clip[data-poster="media/build-sydney-opera-house-poster.webp"]{background-image:url("media/build-sydney-opera-house-poster.webp")}.clip[data-poster="media/build-tokyo-tower-poster.webp"]{background-image:url("media/build-tokyo-tower-poster.webp")}.clip[data-poster="media/build-bank-of-china-tower-poster.webp"]{background-image:url("media/build-bank-of-china-tower-poster.webp")}.clip[data-poster="media/build-empire-state-building-poster.webp"]{background-image:url("media/build-empire-state-building-poster.webp")}.clip[data-poster="media/build-elizabeth-tower-poster.webp"]{background-image:url("media/build-elizabeth-tower-poster.webp")}.clip[data-poster="media/build-willis-tower-poster.webp"]{background-image:url("media/build-willis-tower-poster.webp")}.clip .clip_video,.clip .clip_toggle,[data-open]{display:none}.flat{flex-wrap:wrap}a[data-group][hidden]{display:block;margin-top:8px}.flat a[data-group][hidden]{flex:0 0 100%;order:2}.film_box{aspect-ratio:auto;container-type:inline-size}.film_video{position:static;height:calc(56.25cqw + 64px);object-fit:contain;object-position:top}</style></noscript>
+<script src="js/every-open.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#film">Skip to the film</a>
+
+<!-- ===== A. Top bar (fixed) ===== -->
+<header class="bar" id="top">
+  <div class="bar_bg" aria-hidden="true"></div>
+  <div class="bar_inner">
+    <span class="bar_name">Petar Živković</span>
+    <p class="bar_note"><span class="bar_note-long">Spec work · </span>Unofficial concept<span class="bar_note-more"> · not affiliated with Databento</span></p>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===== B. Hero: the film (night) ===== -->
+<section class="hero section is-night" id="hero" aria-labelledby="hero-title" data-shot="hero">
+  <div class="wrap hero_head">
+    <p class="hero_eyebrow label">Spec campaign · Databento · 2026</p>
+    <h1 class="hero_title" id="hero-title">One API. Every open.</h1>
+    <p class="hero_line">A launch campaign for Asia-Pacific market data on Databento: a <span class="nowrap">30-second</span> film and everything around it.</p>
+  </div>
+  <div class="wrap"><div class="hero_stage">
+    <figure class="film glow" id="film" tabindex="-1" data-film>
+      <div class="film_box">
+        <video class="film_video" id="film-video" width="1920" height="1080" muted loop playsinline preload="auto" controls
+          data-poster-720="media/film-720-poster.webp" data-poster-1080="media/film-1080-poster.webp"
+          aria-label="The Every open film, 30 seconds, with sound; it starts muted. Night ends in New York; Sydney, Tokyo and Hong Kong open one after another on a turning globe; a code sample changes one line; three small chart cards fly to the Databento mark and each grows to fill one of its cells; the mark dissolves and the end card reads One API. Every open.">
+            <source src="media/film-1080-av1.mp4" type='video/mp4; codecs="av01.0.08M.08, mp4a.40.2"' media="(min-width: 800px)">
+            <source src="media/film-1080.mp4" type='video/mp4; codecs="avc1.640032, mp4a.40.2"' media="(min-width: 800px)">
+            <source src="media/film-720-av1.mp4" type='video/mp4; codecs="av01.0.05M.08, mp4a.40.2"' media="(max-width: 799px)">
+            <source src="media/film-720.mp4" type='video/mp4; codecs="avc1.64001F, mp4a.40.2"' media="(max-width: 799px)">
+        </video>
+        <button class="film_mark" type="button" aria-label="Play the film" data-film-mark><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg></button>
+      </div>
+      <div class="film_ui" role="group" aria-label="Film controls">
+        <button class="film_btn film_play" type="button" aria-label="Pause the film" data-film-toggle><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+        <span class="film_time" data-film-time><span data-film-now>0:00</span><span class="film_total"> / <span data-film-total>0:30</span></span></span>
+        <div class="film_seek">
+          <span class="film_track" aria-hidden="true"></span>
+          <span class="film_fill" aria-hidden="true"></span>
+          <input class="film_range" type="range" min="0" max="30" step="0.1" value="0" aria-label="Seek in the film" data-film-seek>
+          <span class="film_thumb" aria-hidden="true"></span>
+        </div>
+        <button class="sound_btn film_sound" type="button" aria-label="Turn on sound" data-sound-btn><svg class="icon-snd-off" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg><svg class="icon-snd-on" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/></svg><span class="sound_text"><span class="sound_lbl sound_lbl-off">Turn on sound</span><span class="sound_lbl sound_lbl-on">Mute</span></span></button>
+        <button class="film_btn film_full" type="button" aria-label="Full screen" data-film-full><svg class="icon-enter" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><svg class="icon-exit" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></button>
+      </div>
+      <p class="film_lines label"><span>Unofficial concept · not affiliated with Databento</span><span>Dataset names, symbols and prices are illustrative.</span></p>
+    </figure>
+  </div></div>
+</section>
+
+<!-- ===== C. The brief (day) ===== -->
+<section class="section is-day has-arc reveal" id="brief" aria-labelledby="brief-title" data-shot="brief">
+  <div class="wrap">
+    <div class="grid brief_grid">
+      <h2 class="section_title" id="brief-title" data-r="lead">A fictional launch campaign.</h2>
+      <p class="section_text" data-r="text">No client set this brief. It is built from the job posting and Databento’s public news. The scenario: Databento adds <span class="nb">Asia-Pacific</span> market data from JPX, HKEX and ASX, on the same API.</p>
+    </div>
+    <dl class="brief_cols">
+      <div class="brief_col" data-r="media"><dt class="label">Insight</dt><dd>Trading no longer stops: New York hands over to Sydney, Tokyo and Hong Kong. Data stacks still break at regional borders, with a different vendor, format and timestamp for each region.</dd></div>
+      <div class="brief_col" data-r="media"><dt class="label">Promise</dt><dd>The same API, the same formats and the same timestamps, from Sydney’s open to Chicago’s close.</dd></div>
+      <div class="brief_col" data-r="media"><dt class="label">Proof</dt><dd>Change one line of code; same schemas; nanosecond timestamps.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ===== D. The idea (night) ===== -->
+<section class="section is-night has-arc" id="idea" aria-labelledby="idea-title" data-shot="idea">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="grid idea_grid">
+        <h2 class="section_title" id="idea-title" data-r="lead">The idea</h2>
+        <p class="section_text" data-r="text">A globe turns on a navy background. Where morning arrives, that city’s landmark stands in daylight and its market card switches to OPEN.</p>
+      </div>
+      <figure class="fig idea_visual glow" data-r="media">
+        <a class="zoom" href="images/kv-16x9-full.webp" data-group="idea" data-w="2400" data-h="1350" aria-haspopup="dialog"><img src="images/kv-16x9-1200.webp" srcset="images/kv-16x9-1200.webp 1200w, images/kv-16x9-full.webp 2400w" sizes="(min-width: 1264px) 1184px, calc(100vw - 40px)" width="1200" height="675" alt="Key visual: a day-lit globe on a navy ground with the headline One API. Every open., three open cards for HKEX, JPX and ASX, and the Hong Kong, Tokyo and Sydney landmarks." loading="lazy" decoding="async"></a>
+        <figcaption class="cap">Key visual, set at 01:40 UTC, when all three markets are open.</figcaption>
+      </figure>
+    </div>
+    <div class="idea_lines reveal">
+      <p class="label" data-r="lead">The lines</p>
+      <ul class="stagger">
+        <li class="lines_item" data-r="media">Good morning, Sydney.</li>
+        <li class="lines_item" data-r="media">Good morning, Tokyo.</li>
+        <li class="lines_item" data-r="media">Good morning, Hong Kong.</li>
+        <li class="lines_item" data-r="media">Somewhere, a market is opening.</li>
+        <li class="lines_item" data-r="media">Change one line.</li>
+        <li class="lines_item" data-r="media">Same API. Same formats. Same timestamps.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== E. The system (day) ===== -->
+<section class="section is-day has-arc" id="system" aria-labelledby="system-title" data-shot="system">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="grid system_grid">
+        <h2 class="section_title" id="system-title" data-r="lead">One scene, switched on and off.</h2>
+        <p class="section_text" data-r="text">Night is the same scene switched off: warm light from the ground, a dark card, a dashed chart. Every picture is one of three compositions, plus a code card and a sign-off.</p>
+      </div>
+      <div class="system_pair" data-r="media">
+        <figure class="fig"><a class="zoom" href="images/sys-city-sydney-full.webp" data-group="system" data-w="2400" data-h="1350" aria-haspopup="dialog"><img src="images/sys-city-sydney-1200.webp" srcset="images/sys-city-sydney-1200.webp 1200w, images/sys-city-sydney-full.webp 2400w" sizes="(min-width: 760px) 580px, calc(100vw - 40px)" width="1200" height="675" alt="The City composition: Good morning, Sydney. The Sydney Opera House in daylight at the globe’s edge, with a large open ASX market card and a depth chart." loading="lazy" decoding="async"></a><figcaption class="cap_name">City</figcaption></figure>
+        <figure class="fig"><a class="zoom" href="images/sys-night-tokyo-full.webp" data-group="system" data-w="2400" data-h="1350" aria-haspopup="dialog"><img src="images/sys-night-tokyo-1200.webp" srcset="images/sys-night-tokyo-1200.webp 1200w, images/sys-night-tokyo-full.webp 2400w" sizes="(min-width: 760px) 580px, calc(100vw - 40px)" width="1200" height="675" alt="The Night composition: Tokyo opens in 3 days. Tokyo Tower lit warm from the ground at night, beside a large closed JPX market card with a dashed chart." loading="lazy" decoding="async"></a><figcaption class="cap_name">Night</figcaption></figure>
+      </div>
+      <p class="system_note label" data-r="media">Dataset names, symbols and prices are illustrative.</p>
+    </div>
+
+    <div class="system_sub reveal">
+      <figure class="fig" data-r="media">
+        <ul class="swatches">
+          <li class="swatch"><span class="swatch_chip" style="background:#0B083A"></span><span class="swatch_name label">Site navy</span><span class="swatch_hex label">#0B083A</span></li>
+          <li class="swatch"><span class="swatch_chip" style="background:#0B0A36"></span><span class="swatch_name label">Space navy</span><span class="swatch_hex label">#0B0A36</span></li>
+          <li class="swatch"><span class="swatch_chip" style="background:#6266E5"></span><span class="swatch_name label">Indigo</span><span class="swatch_hex label">#6266E5</span></li>
+          <li class="swatch"><span class="swatch_chip" style="background:#F35343"></span><span class="swatch_name label">Coral</span><span class="swatch_hex label">#F35343</span></li>
+          <li class="swatch"><span class="swatch_chip" style="background:#E1E4F8"></span><span class="swatch_name label">Day sea</span><span class="swatch_hex label">#E1E4F8</span></li>
+          <li class="swatch"><span class="swatch_chip" style="background:#C3C6EA"></span><span class="swatch_name label">Day land</span><span class="swatch_hex label">#C3C6EA</span></li>
+          <li class="swatch"><span class="swatch_chip" style="background:#1C195D"></span><span class="swatch_name label">Night land</span><span class="swatch_hex label">#1C195D</span></li>
+          <li class="swatch"><span class="swatch_chip" style="background:#F062E4"></span><span class="swatch_name label">Accent strip</span><span class="swatch_hex label">#F062E4</span></li>
+          <li class="swatch"><span class="swatch_chip" style="background:#FFD2C2"></span><span class="swatch_name label">Lit windows</span><span class="swatch_hex label">#FFD2C2</span></li>
+          <li class="swatch"><span class="swatch_chip" style="background:#E07A3C"></span><span class="swatch_name label">Ground light</span><span class="swatch_hex label">#E07A3C</span></li>
+        </ul>
+        <div class="specimen"><p class="label specimen_label">Both typefaces are Databento’s</p><p class="specimen_line specimen_inter">Inter for words</p><p class="specimen_line specimen_mono">Inconsolata for codes and numbers</p></div>
+      </figure>
+    </div>
+
+    <div class="system_sub reveal">
+      <figure class="fig fig-eight" data-r="media">
+        <a class="zoom" href="images/sys-card-full.webp" data-group="card" data-w="2400" data-h="1044" aria-haspopup="dialog"><img src="images/sys-card-1200.webp" srcset="images/sys-card-1200.webp 1200w, images/sys-card-full.webp 2400w" sizes="(min-width: 1264px) 780px, (min-width: 900px) 66vw, calc(100vw - 40px)" width="1200" height="522" alt="The large market card: open and white on the left, closed and navy with dashed curves on the right." loading="lazy" decoding="async"></a>
+        <figcaption class="cap">Open in trading hours; closed outside them, with dashed curves.<span class="cap_note">Dataset names, symbols and prices are illustrative.</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="system_more reveal">
+      <p data-r="media"><button class="btn" type="button" data-open="boards">See the four system boards<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6"/></svg></button></p>
+      <a hidden href="images/sys-board-1-full.webp" data-group="boards" data-w="2400" data-h="1350" data-alt="System board 1: the three compositions Globe, City and Night, the logo rule and the type specimen." data-cap="System board 1 of 4. Dataset names, symbols and prices are illustrative.">System board 1 of 4. Dataset names, symbols and prices are illustrative.</a>
+        <a hidden href="images/sys-board-2-full.webp" data-group="boards" data-w="2400" data-h="1350" data-alt="System board 2: the six landmarks by day and night, the colour shares and the full colour list with hex values." data-cap="System board 2 of 4. Dataset names, symbols and prices are illustrative.">System board 2 of 4. Dataset names, symbols and prices are illustrative.</a>
+        <a hidden href="images/sys-board-3-full.webp" data-group="boards" data-w="2400" data-h="1350" data-alt="System board 3: the market card open and closed, compact cards, and the leader and pin." data-cap="System board 3 of 4. Dataset names, symbols and prices are illustrative.">System board 3 of 4. Dataset names, symbols and prices are illustrative.</a>
+        <a hidden href="images/sys-board-4-full.webp" data-group="boards" data-w="2400" data-h="1350" data-alt="System board 4: the disclaimer rules and the picture formats." data-cap="System board 4 of 4. Dataset names, symbols and prices are illustrative.">System board 4 of 4. Dataset names, symbols and prices are illustrative.</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== F. How it was made (day, steps 1 to 3) ===== -->
+<section class="section is-day" id="making" aria-labelledby="making-title" data-shot="making">
+  <div class="wrap">
+    <header class="chapter reveal">
+      <p class="chapter_label label" data-r="lead">Process</p>
+      <h2 class="section_title" id="making-title" data-r="lead">How it was made</h2>
+    </header>
+
+    <!-- Step 1 -->
+    <article class="step reveal">
+      <header class="step_head">
+        <p class="step_no label" data-r="lead">01</p>
+        <h3 class="step_title" data-r="lead">Eight looks, sketched in FLORA.</h3>
+        <p class="step_text" data-r="text">The look was first sketched in FLORA, in eight styles. Two were kept: a pale isometric look for day, and the same scene with warm lit windows for night.</p>
+      </header>
+      <div class="step_media look">
+        <figure class="fig" data-r="media">
+          <a class="zoom" href="images/proc-explore-overview-full.webp" data-group="making" data-w="2400" data-h="2926" aria-haspopup="dialog"><img src="images/proc-explore-overview-1200.webp" srcset="images/proc-explore-overview-1200.webp 1200w, images/proc-explore-overview-full.webp 2400w" sizes="(min-width: 760px) 580px, calc(100vw - 40px)" width="1200" height="1463" alt="Eight look sheets, A to H, each showing the same eight landmarks in a different style: native light, native dark, flat three-tone, frosted glass, blueprint line, bento tiles, built from bars and monolith." loading="lazy" decoding="async"></a>
+          <figcaption class="cap">AI image generation, used for the look only.</figcaption>
+        </figure>
+        <figure class="fig" data-r="media">
+          <div class="look_stack">
+            <a class="zoom" href="images/proc-look-a-full.webp" data-group="making" data-w="2400" data-h="1350" aria-haspopup="dialog"><img src="images/proc-look-a-1200.webp" srcset="images/proc-look-a-1200.webp 1200w, images/proc-look-a-full.webp 2400w" sizes="(min-width: 760px) 580px, calc(100vw - 40px)" width="1200" height="675" alt="Look A, native light: eight isometric landmarks on pale lavender squares." loading="lazy" decoding="async"></a>
+            <a class="zoom" href="images/proc-look-b-full.webp" data-group="making" data-w="2400" data-h="1350" aria-haspopup="dialog"><img src="images/proc-look-b-1200.webp" srcset="images/proc-look-b-1200.webp 1200w, images/proc-look-b-full.webp 2400w" sizes="(min-width: 760px) 580px, calc(100vw - 40px)" width="1200" height="675" alt="Look B, native dark: the same eight landmarks on navy, with warm lit windows." loading="lazy" decoding="async"></a>
+          </div>
+          <figcaption class="cap">Look A, kept for day, above. Look B, kept for night, below.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- Step 2 -->
+    <article class="step reveal">
+      <header class="step_head">
+        <p class="step_no label" data-r="lead">02</p>
+        <h3 class="step_title" data-r="lead">Built in 3D, in code.</h3>
+        <p class="step_text" data-r="text">3D, built with Claude Code in three.js; day and night. Eight landmarks were modelled; six are in the campaign.</p>
+      </header>
+      <div class="step_media">
+        <figure class="fig" data-r="media">
+          <div class="builds" data-builds>
+          <div class="build">
+            <div class="clip clip-once" style="--ar:1.7778" data-clip data-poster="media/build-sydney-opera-house-poster.webp" data-sync="builds" data-once>
+              <video class="clip_video" width="960" height="540" muted playsinline preload="none" controls aria-label="the Sydney Opera House builds itself from the ground up (plays once, tap to replay, no sound)">
+                <source src="media/build-sydney-opera-house-av1.mp4" type='video/mp4; codecs="av01.0.04M.08"'>
+                <source src="media/build-sydney-opera-house.mp4" type='video/mp4; codecs="avc1.64001F"'>
+              </video>
+              <button class="clip_toggle" type="button" aria-label="Play: the Sydney Opera House builds itself from the ground up (plays once, tap to replay, no sound)"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+            </div>
+            <p class="cap_name">Sydney Opera House</p>
+          </div>
+          <div class="build">
+            <div class="clip clip-once" style="--ar:1.7778" data-clip data-poster="media/build-tokyo-tower-poster.webp" data-sync="builds" data-once>
+              <video class="clip_video" width="960" height="540" muted playsinline preload="none" controls aria-label="the Tokyo Tower builds itself from the ground up (plays once, tap to replay, no sound)">
+                <source src="media/build-tokyo-tower-av1.mp4" type='video/mp4; codecs="av01.0.04M.08"'>
+                <source src="media/build-tokyo-tower.mp4" type='video/mp4; codecs="avc1.64001F"'>
+              </video>
+              <button class="clip_toggle" type="button" aria-label="Play: the Tokyo Tower builds itself from the ground up (plays once, tap to replay, no sound)"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+            </div>
+            <p class="cap_name">Tokyo Tower</p>
+          </div>
+          <div class="build">
+            <div class="clip clip-once" style="--ar:1.7778" data-clip data-poster="media/build-bank-of-china-tower-poster.webp" data-sync="builds" data-once>
+              <video class="clip_video" width="960" height="540" muted playsinline preload="none" controls aria-label="the Bank of China Tower builds itself from the ground up (plays once, tap to replay, no sound)">
+                <source src="media/build-bank-of-china-tower.mp4" type='video/mp4; codecs="avc1.64001F"'>
+              </video>
+              <button class="clip_toggle" type="button" aria-label="Play: the Bank of China Tower builds itself from the ground up (plays once, tap to replay, no sound)"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+            </div>
+            <p class="cap_name">Bank of China Tower</p>
+          </div>
+          <div class="build">
+            <div class="clip clip-once" style="--ar:1.7778" data-clip data-poster="media/build-empire-state-building-poster.webp" data-sync="builds" data-once>
+              <video class="clip_video" width="960" height="540" muted playsinline preload="none" controls aria-label="the Empire State Building builds itself from the ground up (plays once, tap to replay, no sound)">
+                <source src="media/build-empire-state-building.mp4" type='video/mp4; codecs="avc1.64001F"'>
+              </video>
+              <button class="clip_toggle" type="button" aria-label="Play: the Empire State Building builds itself from the ground up (plays once, tap to replay, no sound)"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+            </div>
+            <p class="cap_name">Empire State Building</p>
+          </div>
+          <div class="build">
+            <div class="clip clip-once" style="--ar:1.7778" data-clip data-poster="media/build-elizabeth-tower-poster.webp" data-sync="builds" data-once>
+              <video class="clip_video" width="960" height="540" muted playsinline preload="none" controls aria-label="the Elizabeth Tower builds itself from the ground up (plays once, tap to replay, no sound)">
+                <source src="media/build-elizabeth-tower.mp4" type='video/mp4; codecs="avc1.64001F"'>
+              </video>
+              <button class="clip_toggle" type="button" aria-label="Play: the Elizabeth Tower builds itself from the ground up (plays once, tap to replay, no sound)"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+            </div>
+            <p class="cap_name">Elizabeth Tower</p>
+          </div>
+          <div class="build">
+            <div class="clip clip-once" style="--ar:1.7778" data-clip data-poster="media/build-willis-tower-poster.webp" data-sync="builds" data-once>
+              <video class="clip_video" width="960" height="540" muted playsinline preload="none" controls aria-label="the Willis Tower builds itself from the ground up (plays once, tap to replay, no sound)">
+                <source src="media/build-willis-tower.mp4" type='video/mp4; codecs="avc1.64001F"'>
+              </video>
+              <button class="clip_toggle" type="button" aria-label="Play: the Willis Tower builds itself from the ground up (plays once, tap to replay, no sound)"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+            </div>
+            <p class="cap_name">Willis Tower</p>
+          </div>
+          </div>
+          <figcaption class="cap">Each landmark builds itself in 1.2 seconds, from the ground up.</figcaption>
+        </figure>
+        <figure class="fig fig-eight" data-r="media">
+          <a class="zoom" href="images/proc-night-day-1-full.webp" data-group="making" data-w="1920" data-h="1080" aria-haspopup="dialog"><img src="images/proc-night-day-1-1200.webp" srcset="images/proc-night-day-1-1200.webp 1200w, images/proc-night-day-1-full.webp 1920w" sizes="(min-width: 1264px) 780px, (min-width: 900px) 66vw, calc(100vw - 40px)" width="1200" height="675" alt="Four landmarks in the 3D model, Sydney Opera House, Tokyo Tower, Bank of China Tower and Messeturm, by day on top and by night below. Messeturm is the one that is not in the campaign." loading="lazy" decoding="async"></a>
+          <figcaption class="cap">Four of the eight, day above, night below. Messeturm is not in the campaign.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- Step 3 -->
+    <article class="step reveal">
+      <header class="step_head">
+        <p class="step_no label" data-r="lead">03</p>
+        <h3 class="step_title" data-r="lead">Storyboard, then the card.</h3>
+        <p class="step_text" data-r="text">An early storyboard. The clock in it was later cut.</p>
+      </header>
+      <div class="step_media">
+        <figure class="fig" data-r="media">
+          <div class="pair">
+            <div><a class="zoom" href="images/proc-sheet-1-full.webp" data-group="making" data-w="1600" data-h="900" aria-haspopup="dialog"><img src="images/proc-sheet-1-1200.webp" srcset="images/proc-sheet-1-1200.webp 1200w, images/proc-sheet-1-full.webp 1600w" sizes="(min-width: 760px) 580px, calc(100vw - 40px)" width="1200" height="675" alt="Storyboard sheet 1: shots 1 to 6, from New York a minute before close to Hong Kong, each frame with its on-screen text and motion note." loading="lazy" decoding="async"></a></div>
+            <div><a class="zoom" href="images/proc-sheet-2-full.webp" data-group="making" data-w="1600" data-h="900" aria-haspopup="dialog"><img src="images/proc-sheet-2-1200.webp" srcset="images/proc-sheet-2-1200.webp 1200w, images/proc-sheet-2-full.webp 1600w" sizes="(min-width: 760px) 580px, calc(100vw - 40px)" width="1200" height="675" alt="Storyboard sheet 2: shots 7 to 12, from three markets open to the end card. Sheet 2 ends on the film’s end card." loading="lazy" decoding="async"></a></div>
+          </div>
+          <figcaption class="cap">Storyboard for this unofficial concept: shots 1 to 6, then 7 to 12.<span class="cap_note">Dataset names, symbols and prices are illustrative.</span></figcaption>
+        </figure>
+        <figure class="fig fig-eight" data-r="media">
+          <a class="zoom" href="images/proc-cards-full.webp" data-group="making" data-w="1410" data-h="650" aria-haspopup="dialog"><img src="images/proc-cards-1200.webp" srcset="images/proc-cards-1200.webp 1200w, images/proc-cards-full.webp 1410w" sizes="(min-width: 1264px) 780px, (min-width: 900px) 66vw, calc(100vw - 40px)" width="1200" height="553" alt="Two market card designs on the globe. Option A, Depth, on the left has stepped bid and ask curves. Option B, Ladder, on the right has a price ladder." loading="lazy" decoding="async"></a>
+          <figcaption class="cap">Two card designs were tried. Depth, on the left, was chosen.<span class="cap_note">Dataset names, symbols and prices are illustrative.</span></figcaption>
+        </figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== F (continued). The film part (night) ===== -->
+<section class="section is-night has-arc" id="animation" aria-label="How it was made, steps 4 and 5" data-shot="animation">
+  <div class="wrap">
+
+    <!-- Step 4 -->
+    <article class="step reveal">
+      <header class="step_head">
+        <p class="step_no label" data-r="lead">04</p>
+        <h3 class="step_title" data-r="lead">Animated in code, frame by frame.</h3>
+        <p class="step_text" data-r="text">Two passes on one clock: a 3D plate, then type and cards drawn on top. 12 shots, 900 frames.</p>
+      </header>
+      <div class="step_media">
+        <figure class="fig glow" data-r="media">
+          <div class="compare" data-compare>
+            <img src="images/proc-frame-504-1200.webp" srcset="images/proc-frame-504-1200.webp 1200w, images/proc-frame-504-full.webp 1920w" sizes="(min-width: 1264px) 1184px, 100vw" width="1200" height="675" alt="Frame 504, finished: the globe with the headline Asia-Pacific market data. Now on Databento., three open cards and the disclaimer." loading="lazy" decoding="async">
+            <img class="compare_top" src="images/proc-plate-504-1200.webp" srcset="images/proc-plate-504-1200.webp 1200w, images/proc-plate-504-full.webp 1920w" sizes="(min-width: 1264px) 1184px, 100vw" width="1200" height="675" alt="Frame 504 as a 3D plate: the same globe with the Hong Kong, Tokyo and Sydney landmarks and no type or cards." loading="lazy" decoding="async">
+            <span class="compare_line" aria-hidden="true"></span>
+            <input class="compare_range" type="range" min="0" max="100" step="1" value="50" aria-label="Compare the 3D plate with the finished frame">
+            <span class="compare_grip" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span>
+            <span class="compare_tag compare_tag-left label" aria-hidden="true">3D plate</span>
+            <span class="compare_tag compare_tag-right label" aria-hidden="true">Finished frame</span>
+          </div>
+          <figcaption class="cap">Frame 504, at 16.8 seconds, before and after.<span class="cap_note">Dataset names, symbols and prices are illustrative.</span></figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- Step 5 -->
+    <article class="step reveal">
+      <header class="step_head">
+        <p class="step_no label" data-r="lead">05</p>
+        <h3 class="step_title" data-r="lead">The last two per cent.</h3>
+        <p class="step_text" data-r="text">The big card changes into the small one piece by piece. A slight handheld float moves the world; the type stays still.</p>
+      </header>
+      <div class="step_media">
+        <figure class="fig glow glow-end" data-r="media">
+          <div class="clip" style="--ar:1.7778" data-clip data-poster="media/morph-slow-poster.webp">
+  <video class="clip_video" width="1280" height="720" muted loop playsinline preload="none" controls aria-label="The large market card changes into the small one piece by piece, at quarter speed (looping clip, no sound)">
+    <source src="media/morph-slow.mp4" type='video/mp4; codecs="avc1.64001F"'>
+  </video>
+  <button class="clip_toggle" type="button" aria-label="Play: The large market card changes into the small one piece by piece, at quarter speed (looping clip, no sound)"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+</div>
+          <figcaption class="cap">The four card changes at quarter speed.<span class="cap_note">Dataset names, symbols and prices are illustrative.</span></figcaption>
+        </figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== G. The campaign (night, continuous) ===== -->
+<section class="section is-night" id="campaign" aria-labelledby="campaign-title" data-shot="campaign">
+  <div class="wrap">
+    <header class="chapter reveal">
+      <p class="chapter_label label" data-r="lead">Campaign</p>
+      <h2 class="section_title" id="campaign-title" data-r="lead">The campaign</h2>
+    </header>
+
+    <!-- G1 Film, three shapes -->
+    <div class="block reveal" id="shapes">
+      <header class="block_head">
+        <h3 class="block_title" data-r="lead">Film, three shapes.</h3>
+        <div class="block_caps" data-r="text"><p class="block_cap">1:1 and 9:16 match the film frame for frame; one soundtrack fits all.</p><p class="block_cap">Music generated with AI tools in FLORA, then edited and mixed in code.</p><div class="sound_row" hidden role="group" aria-label="Sound for the 16:9 clip"><button class="sound_btn" type="button" aria-label="Turn on sound, plays from the 16:9 clip" hidden data-sound-btn data-name-off="Turn on sound, plays from the 16:9 clip" data-name-on="Mute, 16:9 clip"><svg class="icon-snd-off" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg><svg class="icon-snd-on" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/></svg><span class="sound_text"><span class="sound_lbl sound_lbl-off">Turn on sound</span><span class="sound_lbl sound_lbl-on">Mute</span></span></button></div></div>
+      </header>
+      <div data-r="media">
+        <div class="shapes">
+          <figure class="fig" style="--ar:1.7778"><div class="clip" style="--ar:1.7778" data-clip data-sound data-poster="media/cut-16x9-poster.webp" data-sync="shapes">
+  <video class="clip_video" width="960" height="540" muted loop playsinline preload="none" controls aria-label="The film in 16:9, 30 seconds, looping, with sound, starts muted">
+    <source src="media/cut-16x9.mp4" type='video/mp4; codecs="avc1.64001F, mp4a.40.2"'>
+  </video>
+  <button class="clip_toggle" type="button" aria-label="Play: The film in 16:9, 30 seconds, looping, with sound, starts muted"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+</div><figcaption class="cap_name">16:9</figcaption></figure>
+          <figure class="fig" style="--ar:1"><div class="clip" style="--ar:1" data-clip data-poster="media/cut-1x1-poster.webp" data-sync="shapes">
+  <video class="clip_video" width="720" height="720" muted loop playsinline preload="none" controls aria-label="The film in 1:1, 30 seconds, looping, with sound, always muted here">
+    <source src="media/cut-1x1-av1.mp4" type='video/mp4; codecs="av01.0.04M.08, mp4a.40.2"'>
+    <source src="media/cut-1x1.mp4" type='video/mp4; codecs="avc1.64001F, mp4a.40.2"'>
+  </video>
+  <button class="clip_toggle" type="button" aria-label="Play: The film in 1:1, 30 seconds, looping, with sound, always muted here"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+</div><figcaption class="cap_name">1:1</figcaption></figure>
+          <figure class="fig" style="--ar:0.5625"><div class="clip" style="--ar:0.5625" data-clip data-poster="media/cut-9x16-poster.webp" data-sync="shapes">
+  <video class="clip_video" width="720" height="1280" muted loop playsinline preload="none" controls aria-label="The film in 9:16, 30 seconds, looping, with sound, always muted here">
+    <source src="media/cut-9x16-av1.mp4" type='video/mp4; codecs="av01.0.05M.08, mp4a.40.2"'>
+    <source src="media/cut-9x16.mp4" type='video/mp4; codecs="avc1.64001F, mp4a.40.2"'>
+  </video>
+  <button class="clip_toggle" type="button" aria-label="Play: The film in 9:16, 30 seconds, looping, with sound, always muted here"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+</div><figcaption class="cap_name">9:16</figcaption></figure>
+        </div>
+        <div class="shapes_loop">
+          <figure class="fig"><div class="clip" style="--ar:1" data-clip data-poster="media/loop-1x1-poster.webp">
+  <video class="clip_video" width="720" height="720" muted loop playsinline preload="none" controls aria-label="A 9.9 second square loop of the film, no sound">
+    <source src="media/loop-1x1-av1.mp4" type='video/mp4; codecs="av01.0.04M.08"'>
+    <source src="media/loop-1x1.mp4" type='video/mp4; codecs="avc1.64001F"'>
+  </video>
+  <button class="clip_toggle" type="button" aria-label="Play: A 9.9 second square loop of the film, no sound"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+</div></figure>
+          <p class="cap">Also a 9.9 s square loop.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- G2 Launch page -->
+    <div class="block reveal" id="launch">
+      <header class="block_head">
+        <h3 class="block_title" data-r="lead">Launch page.</h3>
+        <div class="block_caps" data-r="text"><p class="block_cap">Mock-up of a launch page for Databento’s site. Built as HTML and in Figma.</p></div>
+      </header>
+      <div class="launch" data-r="media">
+        <div class="launch_item">
+          <figure class="fig">
+            <div class="frame">
+              <div class="frame_bar" aria-hidden="true"><span class="frame_dot"></span><span class="frame_dot"></span><span class="frame_dot"></span></div>
+              <div class="frame_screen"><img src="images/launch-first-desktop-1200.webp" srcset="images/launch-first-desktop-1200.webp 1200w, images/launch-first-desktop-full.webp 1440w" sizes="(min-width: 1264px) 780px, calc(100vw - 42px)" width="1200" height="750" alt="Mock-up of the launch page, first screen at 1440 px: a Databento-style header, the headline One API. Every open., a globe with three open cards and a button." loading="lazy" decoding="async"></div>
+            </div>
+            <figcaption class="cap_name">Desktop, 1440 px</figcaption>
+          </figure>
+          <p class="launch_actions"><a class="btn" href="images/launch-page-desktop-full.webp" data-group="launch" data-w="1440" data-h="9106" aria-haspopup="dialog" data-alt="Mock-up of the full launch page at 1440 px wide: header, first screen, sections and footer." data-cap="Mock-up of the full launch page, 1440 px wide.">See the whole page<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6"/></svg></a></p>
+        </div>
+        <div class="launch_item">
+          <figure class="fig">
+            <div class="frame frame-phone">
+              <div class="frame_screen"><img src="images/launch-first-mobile-full.webp" srcset="images/launch-first-mobile-full.webp 390w" sizes="280px" width="390" height="844" alt="Mock-up of the launch page, first screen at 390 px: header, headline, globe and three venue rows." loading="lazy" decoding="async"></div>
+            </div>
+            <figcaption class="cap_name">Mobile, 390 px</figcaption>
+          </figure>
+          <p class="launch_actions"><a class="btn" href="images/launch-page-mobile-full.webp" data-group="launch" data-w="600" data-h="16323" aria-haspopup="dialog" data-alt="Mock-up of the full launch page at phone width: header, first screen, sections and footer." data-cap="Mock-up of the full launch page, phone width.">See the whole page<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6"/></svg></a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- G3 Launch email -->
+    <div class="block reveal" id="email">
+      <header class="block_head">
+        <h3 class="block_title" data-r="lead">Launch email.</h3>
+        <div class="block_caps" data-r="text"><p class="block_cap">Mock-up of a launch email.</p></div>
+      </header>
+      <div data-r="media">
+        <div class="flat flat-peeks">
+          <figure class="fig" style="--ar:1.7"><a class="zoom" href="images/email-desktop-full.webp" data-group="email" data-w="1200" data-h="7444" aria-haspopup="dialog" data-cap="Mock-up of the launch email, desktop, light."><span class="peek"><img src="images/email-desktop-full.webp" srcset="images/email-desktop-full.webp 1200w" sizes="(min-width: 900px) 640px, 80vw" width="1200" height="7444" alt="Mock-up of the launch email at 600 px, light mode: the top of the full-length email." loading="lazy" decoding="async"></span></a><figcaption class="cap_name">Desktop</figcaption></figure>
+          <figure class="fig" style="--ar:0.9"><a class="zoom" href="images/email-mobile-full.webp" data-group="email" data-w="750" data-h="7274" aria-haspopup="dialog" data-cap="Mock-up of the launch email, mobile, light."><span class="peek"><img src="images/email-mobile-full.webp" srcset="images/email-mobile-full.webp 750w" sizes="(min-width: 900px) 360px, 60vw" width="750" height="7274" alt="Mock-up of the launch email at 375 px, light mode: the top of the full-length email." loading="lazy" decoding="async"></span></a><figcaption class="cap_name">Mobile</figcaption></figure>
+          <a hidden href="images/email-desktop-dark-full.webp" data-group="email" data-w="1200" data-h="7444" data-alt="Mock-up of the launch email at 600 px, dark mode: the full-length email." data-cap="Mock-up of the launch email, desktop, dark.">Mock-up of the launch email, desktop, dark.</a>
+          <a hidden href="images/email-mobile-dark-full.webp" data-group="email" data-w="750" data-h="7274" data-alt="Mock-up of the launch email at 375 px, dark mode: the full-length email." data-cap="Mock-up of the launch email, mobile, dark.">Mock-up of the launch email, mobile, dark.</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- G4 Social -->
+    <div class="block reveal" id="social">
+      <header class="block_head">
+        <h3 class="block_title" data-r="lead">Social.</h3>
+        <div class="block_caps" data-r="text"><p class="block_cap">5 posts, 14 stills in 4:5, 1:1 and 16:9.</p><p class="block_cap">City sub-lines carry the local opening time.</p></div>
+      </header>
+      <div data-r="media">
+        <div class="flat flat-social">
+          <figure class="fig" style="--ar:0.8"><a class="zoom" href="images/social-launch-4x5-full.webp" data-group="social" data-w="2160" data-h="2700" aria-haspopup="dialog" data-cap="Launch, 4:5"><img src="images/social-launch-4x5-800.webp" srcset="images/social-launch-4x5-800.webp 800w, images/social-launch-4x5-1200.webp 1200w" sizes="(min-width: 900px) 224px, 70vw" width="800" height="1000" alt="Launch post, 4:5: the headline One API. Every open. over a globe with three open cards." loading="lazy" decoding="async"></a><figcaption class="cap cap_name">Launch</figcaption></figure>
+          <a hidden href="images/social-launch-16x9-full.webp" data-group="social" data-w="2400" data-h="1350" data-alt="Launch post, 16:9: the headline One API. Every open. beside a globe with three open cards." data-cap="Launch, 16:9">Launch, 16:9</a>
+          <figure class="fig" style="--ar:0.8"><a class="zoom" href="images/social-sydney-4x5-full.webp" data-group="social" data-w="2160" data-h="2700" aria-haspopup="dialog" data-cap="Sydney, 4:5"><img src="images/social-sydney-4x5-800.webp" srcset="images/social-sydney-4x5-800.webp 800w, images/social-sydney-4x5-1200.webp 1200w" sizes="(min-width: 900px) 224px, 70vw" width="800" height="1000" alt="Sydney post, 4:5: Good morning, Sydney. The Sydney Opera House by day and a small open ASX card." loading="lazy" decoding="async"></a><figcaption class="cap cap_name">Sydney</figcaption></figure>
+          <a hidden href="images/social-sydney-1x1-full.webp" data-group="social" data-w="2160" data-h="2160" data-alt="Sydney post, 1:1: Good morning, Sydney. ASX opens 10:00 Sydney time, with the Opera House." data-cap="Sydney, 1:1">Sydney, 1:1</a>
+          <a hidden href="images/social-sydney-16x9-full.webp" data-group="social" data-w="2400" data-h="1350" data-alt="Sydney post, 16:9: Good morning, Sydney. The Opera House and a large open ASX card." data-cap="Sydney, 16:9">Sydney, 16:9</a>
+          <figure class="fig" style="--ar:0.8"><a class="zoom" href="images/social-tokyo-4x5-full.webp" data-group="social" data-w="2160" data-h="2700" aria-haspopup="dialog" data-cap="Tokyo, 4:5"><img src="images/social-tokyo-4x5-800.webp" srcset="images/social-tokyo-4x5-800.webp 800w, images/social-tokyo-4x5-1200.webp 1200w" sizes="(min-width: 900px) 224px, 70vw" width="800" height="1000" alt="Tokyo post, 4:5: Good morning, Tokyo. Tokyo Tower and a large open JPX card." loading="lazy" decoding="async"></a><figcaption class="cap cap_name">Tokyo</figcaption></figure>
+          <a hidden href="images/social-tokyo-1x1-full.webp" data-group="social" data-w="2160" data-h="2160" data-alt="Tokyo post, 1:1: Good morning, Tokyo. JPX opens 09:00 Tokyo time, with Tokyo Tower." data-cap="Tokyo, 1:1">Tokyo, 1:1</a>
+          <a hidden href="images/social-tokyo-16x9-full.webp" data-group="social" data-w="2400" data-h="1350" data-alt="Tokyo post, 16:9: Good morning, Tokyo. Tokyo Tower and a large open JPX card." data-cap="Tokyo, 16:9">Tokyo, 16:9</a>
+          <figure class="fig" style="--ar:0.8"><a class="zoom" href="images/social-hong-kong-4x5-full.webp" data-group="social" data-w="2160" data-h="2700" aria-haspopup="dialog" data-cap="Hong Kong, 4:5"><img src="images/social-hong-kong-4x5-800.webp" srcset="images/social-hong-kong-4x5-800.webp 800w, images/social-hong-kong-4x5-1200.webp 1200w" sizes="(min-width: 900px) 224px, 70vw" width="800" height="1000" alt="Hong Kong post, 4:5: Good morning, Hong Kong. The Bank of China Tower and a large open HKEX card." loading="lazy" decoding="async"></a><figcaption class="cap cap_name">Hong Kong</figcaption></figure>
+          <a hidden href="images/social-hong-kong-1x1-full.webp" data-group="social" data-w="2160" data-h="2160" data-alt="Hong Kong post, 1:1: Good morning, Hong Kong. HKEX opens 09:30 Hong Kong time." data-cap="Hong Kong, 1:1">Hong Kong, 1:1</a>
+          <a hidden href="images/social-hong-kong-16x9-full.webp" data-group="social" data-w="2400" data-h="1350" data-alt="Hong Kong post, 16:9: Good morning, Hong Kong. The Bank of China Tower and a large open HKEX card." data-cap="Hong Kong, 16:9">Hong Kong, 16:9</a>
+          <figure class="fig" style="--ar:0.8"><a class="zoom" href="images/social-countdown-4x5-full.webp" data-group="social" data-w="2160" data-h="2700" aria-haspopup="dialog" data-cap="Countdown, 4:5"><img src="images/social-countdown-4x5-800.webp" srcset="images/social-countdown-4x5-800.webp 800w, images/social-countdown-4x5-1200.webp 1200w" sizes="(min-width: 900px) 224px, 70vw" width="800" height="1000" alt="Countdown post, 4:5: Tokyo opens in 3 days, with Tokyo Tower lit at night and a closed JPX card." loading="lazy" decoding="async"></a><figcaption class="cap cap_name">Countdown</figcaption></figure>
+          <a hidden href="images/social-countdown-1x1-full.webp" data-group="social" data-w="2160" data-h="2160" data-alt="Countdown post, 1:1: Tokyo opens in 3 days, with a closed JPX card." data-cap="Countdown, 1:1">Countdown, 1:1</a>
+          <a hidden href="images/social-countdown-16x9-full.webp" data-group="social" data-w="2400" data-h="1350" data-alt="Countdown post, 16:9: Tokyo opens in 3 days, with Tokyo Tower and a closed JPX card." data-cap="Countdown, 16:9">Countdown, 16:9</a>
+        </div>
+        <p class="social_actions"><button class="btn" type="button" data-open="social">See all 14 stills<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6"/></svg></button></p>
+        <p class="social_note label">Dataset names, symbols and prices are illustrative. The count is illustrative.</p>
+      </div>
+    </div>
+
+    <!-- G5 Event kit -->
+    <div class="block reveal" id="event">
+      <header class="block_head">
+        <h3 class="block_title" data-r="lead">Event kit.</h3>
+        <div class="block_caps" data-r="text"><p class="block_cap">Stand mock-ups: roll-up 850 × 2000 mm, backdrop 3000 × 2250 mm.</p></div>
+      </header>
+      <div data-r="media">
+        <div class="flat flat-event">
+          <figure class="fig" style="--ar:0.4279;--w:0.4279"><a class="zoom" href="images/event-rollup-full.webp" data-group="event" data-w="2400" data-h="5609" aria-haspopup="dialog"><img src="images/event-rollup-1200.webp" srcset="images/event-rollup-1200.webp 1200w, images/event-rollup-full.webp 2400w" sizes="(min-width: 900px) 160px, 120px" width="1200" height="2804" alt="Roll-up banner mock-up, 850 by 2000 mm: the headline One API. Every open., a globe with small Hong Kong and Tokyo landmarks that lean with it and the Sydney Opera House seen from above, and the Databento logo at the top." loading="lazy" decoding="async"></a><figcaption class="cap_name">Roll-up · mock-up</figcaption></figure>
+          <figure class="fig" style="--ar:1.3318;--w:1.3318"><a class="zoom" href="images/event-backdrop-full.webp" data-group="event" data-w="2400" data-h="1802" aria-haspopup="dialog"><img src="images/event-backdrop-1200.webp" srcset="images/event-backdrop-1200.webp 1200w, images/event-backdrop-full.webp 2400w" sizes="(min-width: 900px) 440px, 400px" width="1200" height="901" alt="Backdrop mock-up, 3000 by 2250 mm: the headline, three morning greetings, a venue board for ASX, JPX and HKEX with local times, and a large globe with three small landmarks that lean with it." loading="lazy" decoding="async"></a><figcaption class="cap_name">Backdrop · mock-up</figcaption></figure>
+          <figure class="fig" style="--ar:1;--w:0.5"><a class="zoom" href="images/event-sticker-full.webp" data-group="event" data-w="1559" data-h="1559" aria-haspopup="dialog" data-round><img class="round" src="images/event-sticker-800.webp" srcset="images/event-sticker-800.webp 800w, images/event-sticker-1200.webp 1200w" sizes="(min-width: 900px) 170px, 300px" width="800" height="800" alt="The 60 mm round sticker: One API. Every open. and databento.com over the top of the globe, with the disclaimer set on an arc." loading="lazy" decoding="async"></a><figcaption class="cap_name">Sticker · 60 mm</figcaption></figure>
+          <figure class="fig" style="--ar:0.7131;--w:0.57"><a class="zoom" href="images/event-handout-1-full.webp" data-group="event" data-w="1819" data-h="2551" aria-haspopup="dialog"><img src="images/event-handout-1-1200.webp" srcset="images/event-handout-1-1200.webp 1200w, images/event-handout-1-full.webp 1819w" sizes="(min-width: 900px) 190px, 220px" width="1200" height="1683" alt="A5 handout, front: the headline One API. Every open. over a globe with three open cards." loading="lazy" decoding="async"></a><figcaption class="cap_name">Handout · A5, front</figcaption></figure>
+          <figure class="fig" style="--ar:0.7131;--w:0.57"><a class="zoom" href="images/event-handout-2-full.webp" data-group="event" data-w="1819" data-h="2551" aria-haspopup="dialog"><img src="images/event-handout-2-1200.webp" srcset="images/event-handout-2-1200.webp 1200w, images/event-handout-2-full.webp 1819w" sizes="(min-width: 900px) 190px, 220px" width="1200" height="1683" alt="A5 handout, back: a table of venues with local opening times, the line Same API. Same formats. Same timestamps., a code sample and a sign-up button." loading="lazy" decoding="async"></a><figcaption class="cap_name">Handout · A5, back · mock-up</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- ===== K. Credit and contact (day) ===== -->
+<footer class="section is-day has-arc foot reveal" id="contact" data-shot="contact">
+  <div class="wrap">
+    <p class="foot_credit" data-r="lead">Concept, art direction and design are mine. The film is animated in code with Claude Code. The stills, pages, print files and 3D landmarks were also built in code with Claude Code, from one kit, to that art direction.</p>
+    <div class="foot_cols">
+      <div class="foot_main" data-r="text">
+        <p class="foot_cta">Let’s talk.</p>
+        <p class="foot_line">Open to full-time roles, hybrid in Zagreb or remote, and I can start right away. The fastest way to reach me is email.</p>
+      </div>
+      <ul class="foot_links" data-r="media">
+        <li><a class="foot_link foot_link-main" href="mailto:peter.zivkovic@gmail.com">peter.zivkovic@gmail.com</a></li>
+        <li><a class="foot_link" href="https://www.linkedin.com/in/petarz/" target="_blank" rel="noopener">linkedin.com/in/petarz<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+      </ul>
+    </div>
+    <p class="foot_small label" data-r="media">© 2026 Petar Živković, a brand and digital designer in Zagreb, Croatia. Spec work. Unofficial concept · not affiliated with Databento. Databento and its logo belong to Databento; they appear here only inside labelled mock-ups.</p>
+  </div>
+</footer>
+
+<!-- ===== Picture viewer ===== -->
+<dialog class="lightbox" id="lightbox" aria-label="Picture viewer">
+  <div class="lightbox_panel">
+    <div class="lightbox_bar">
+      <p class="lightbox_count label" aria-live="polite"></p>
+      <button class="lightbox_btn lightbox_close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    </div>
+    <div class="lightbox_stage" tabindex="-1"><img class="lightbox_img" alt="" width="1200" height="675"></div>
+    <div class="lightbox_foot">
+      <p class="lightbox_cap"></p>
+      <div class="lightbox_nav" hidden>
+        <button class="lightbox_btn lightbox_prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="lightbox_btn lightbox_next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+</body>
+</html>
